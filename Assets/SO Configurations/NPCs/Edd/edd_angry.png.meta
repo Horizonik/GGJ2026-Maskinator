@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 98383b69dc1da3547afc4c0d15c10d51
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6887560114713549181
+    second: edd_angry_0
+  - first:
+      213: 4930956728091878536
+    second: edd_angry_1
+  - first:
+      213: -2754221434311461456
+    second: edd_angry_2
+  - first:
+      213: 1885309646183082747
+    second: edd_angry_3
+  - first:
+      213: 2622665037752176971
+    second: edd_angry_4
+  - first:
+      213: -7004559215415792597
+    second: edd_angry_5
+  - first:
+      213: -5651085920531638974
+    second: edd_angry_6
+  - first:
+      213: 7303564539638666463
+    second: edd_angry_7
+  - first:
+      213: 8114991547697982082
+    second: edd_angry_8
+  - first:
+      213: -8258835473396370248
+    second: edd_angry_9
+  - first:
+      213: -4221402337679739807
+    second: edd_angry_10
+  - first:
+      213: -596610694051474778
+    second: edd_angry_11
+  - first:
+      213: 5592930917835612089
+    second: edd_angry_12
+  - first:
+      213: 7804150633166270508
+    second: edd_angry_13
+  - first:
+      213: 1427104549480660008
+    second: edd_angry_14
+  - first:
+      213: 2622678194605631837
+    second: edd_angry_15
+  - first:
+      213: -8383166260129999317
+    second: edd_angry_16
+  - first:
+      213: 7328295859931506220
+    second: edd_angry_17
+  - first:
+      213: -2231899326060246438
+    second: edd_angry_18
+  - first:
+      213: 5916861485361253370
+    second: edd_angry_19
+  - first:
+      213: -475909559869218074
+    second: edd_angry_20
+  - first:
+      213: 8807499597787613115
+    second: edd_angry_21
+  - first:
+      213: 2568136759649116462
+    second: edd_angry_22
+  - first:
+      213: 1103671784368696045
+    second: edd_angry_23
+  - first:
+      213: 4772810599853875679
+    second: edd_angry_24
+  - first:
+      213: -6556775429834903013
+    second: edd_angry_25
+  - first:
+      213: -2818586554511491109
+    second: edd_angry_26
+  - first:
+      213: 8365563112492097985
+    second: edd_angry_27
+  - first:
+      213: 5462298698621870816
+    second: edd_angry_28
+  - first:
+      213: 3766028110917304077
+    second: edd_angry_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: edd_angry_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7956a6be67859f50800000000000000
+      internalID: 6887560114713549181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8842db4d4074e6440800000000000000
+      internalID: 4930956728091878536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_2
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5391fa23a07c9d0800000000000000
+      internalID: -2754221434311461456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_3
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa2c586227f92a10800000000000000
+      internalID: 1885309646183082747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_4
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b411e04d4f3956420800000000000000
+      internalID: 2622665037752176971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_5
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ce3fc518ecace90800000000000000
+      internalID: -7004559215415792597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_6
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2451087cb4f4391b0800000000000000
+      internalID: -5651085920531638974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_7
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd45d4bb0497b5560800000000000000
+      internalID: 7303564539638666463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_8
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1600
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae5db41dd3e9070800000000000000
+      internalID: 8114991547697982082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_9
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b470d5e4e8b26d80800000000000000
+      internalID: -8258835473396370248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164789890f09a65c0800000000000000
+      internalID: -4221402337679739807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_11
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2dcd71cb968b7f0800000000000000
+      internalID: -596610694051474778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_12
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf14e289051e9d40800000000000000
+      internalID: 5592930917835612089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_13
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20f38717a9ed4c60800000000000000
+      internalID: 7804150633166270508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_14
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c7321d6081ec310800000000000000
+      internalID: 1427104549480660008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_15
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59a1a52cef956420800000000000000
+      internalID: 2622678194605631837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_16
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2659ebc3b209ab80800000000000000
+      internalID: -8383166260129999317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_17
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1152
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26ee24f14653b560800000000000000
+      internalID: 7328295859931506220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_18
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5aceb75363b601e0800000000000000
+      internalID: -2231899326060246438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_19
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbc52c0c2aec1250800000000000000
+      internalID: 5916861485361253370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_20
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e268cad6ca3569f0800000000000000
+      internalID: -475909559869218074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_21
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7c68558368a3a70800000000000000
+      internalID: 8807499597787613115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_22
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21228db6cad3a320800000000000000
+      internalID: 2568136759649116462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_23
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deaeaefe3a7015f00800000000000000
+      internalID: 1103671784368696045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_24
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1628004fd6c3240800000000000000
+      internalID: 4772810599853875679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_25
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b127ea06c77a105a0800000000000000
+      internalID: -6556775429834903013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_26
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 704
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf76a1567e52e8d0800000000000000
+      internalID: -2818586554511491109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_27
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 256
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1e3320453781470800000000000000
+      internalID: 8365563112492097985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_28
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e26f64d9bbfdcb40800000000000000
+      internalID: 5462298698621870816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_angry_29
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 256
+        width: 204
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f7c551d9e934430800000000000000
+      internalID: 3766028110917304077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b6322dce7e9f0304dabc88cacb187717
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      edd_angry_0: 6887560114713549181
+      edd_angry_1: 4930956728091878536
+      edd_angry_10: -4221402337679739807
+      edd_angry_11: -596610694051474778
+      edd_angry_12: 5592930917835612089
+      edd_angry_13: 7804150633166270508
+      edd_angry_14: 1427104549480660008
+      edd_angry_15: 2622678194605631837
+      edd_angry_16: -8383166260129999317
+      edd_angry_17: 7328295859931506220
+      edd_angry_18: -2231899326060246438
+      edd_angry_19: 5916861485361253370
+      edd_angry_2: -2754221434311461456
+      edd_angry_20: -475909559869218074
+      edd_angry_21: 8807499597787613115
+      edd_angry_22: 2568136759649116462
+      edd_angry_23: 1103671784368696045
+      edd_angry_24: 4772810599853875679
+      edd_angry_25: -6556775429834903013
+      edd_angry_26: -2818586554511491109
+      edd_angry_27: 8365563112492097985
+      edd_angry_28: 5462298698621870816
+      edd_angry_29: 3766028110917304077
+      edd_angry_3: 1885309646183082747
+      edd_angry_4: 2622665037752176971
+      edd_angry_5: -7004559215415792597
+      edd_angry_6: -5651085920531638974
+      edd_angry_7: 7303564539638666463
+      edd_angry_8: 8114991547697982082
+      edd_angry_9: -8258835473396370248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

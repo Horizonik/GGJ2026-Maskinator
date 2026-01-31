@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 05573eac7037d254ea9f3438c785bf7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3111228480834978955
+    second: PK_happy2_0
+  - first:
+      213: -8842316283100309539
+    second: PK_happy2_1
+  - first:
+      213: -4117163219139596823
+    second: PK_happy2_2
+  - first:
+      213: -7713833110129189000
+    second: PK_happy2_3
+  - first:
+      213: -6850360068376643550
+    second: PK_happy2_4
+  - first:
+      213: -687763236662872244
+    second: PK_happy2_5
+  - first:
+      213: -7608516678849919473
+    second: PK_happy2_6
+  - first:
+      213: -2721221905490769878
+    second: PK_happy2_7
+  - first:
+      213: 6640632493916896246
+    second: PK_happy2_8
+  - first:
+      213: -599903472701596993
+    second: PK_happy2_9
+  - first:
+      213: -6085130080552778053
+    second: PK_happy2_10
+  - first:
+      213: 1143040186681341771
+    second: PK_happy2_11
+  - first:
+      213: -1905687553221057495
+    second: PK_happy2_12
+  - first:
+      213: 4883081406845209868
+    second: PK_happy2_13
+  - first:
+      213: -680241981735340899
+    second: PK_happy2_14
+  - first:
+      213: -5228948465243283976
+    second: PK_happy2_15
+  - first:
+      213: 9222250096118340836
+    second: PK_happy2_16
+  - first:
+      213: -4541839418276063167
+    second: PK_happy2_17
+  - first:
+      213: 5428459265980900127
+    second: PK_happy2_18
+  - first:
+      213: -4601307028418305118
+    second: PK_happy2_19
+  - first:
+      213: -1009598410233260713
+    second: PK_happy2_20
+  - first:
+      213: -7874334113923706122
+    second: PK_happy2_21
+  - first:
+      213: 3206198176159177422
+    second: PK_happy2_22
+  - first:
+      213: -2842522892325103312
+    second: PK_happy2_23
+  - first:
+      213: 8393169299277636698
+    second: PK_happy2_24
+  - first:
+      213: -2892292009413261958
+    second: PK_happy2_25
+  - first:
+      213: -8489140187044746204
+    second: PK_happy2_26
+  - first:
+      213: -8644842932405474510
+    second: PK_happy2_27
+  - first:
+      213: 2460263273435001094
+    second: PK_happy2_28
+  - first:
+      213: -793369277345837685
+    second: PK_happy2_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PK_happy2_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57bb0c04e22b2d4d0800000000000000
+      internalID: -3111228480834978955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_1
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7572a6038c94580800000000000000
+      internalID: -8842316283100309539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_2
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed61e8add5ecd6c0800000000000000
+      internalID: -4117163219139596823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_3
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f5a1ee7a5f2f490800000000000000
+      internalID: -7713833110129189000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b3e400d1aee0a0800000000000000
+      internalID: -6850360068376643550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_5
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47f22deaf29476f0800000000000000
+      internalID: -687763236662872244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_6
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f060489646e196690800000000000000
+      internalID: -7608516678849919473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_7
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28063838174c3ad0800000000000000
+      internalID: -2721221905490769878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_8
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1686
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb35d3d114482c50800000000000000
+      internalID: 6640632493916896246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_9
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba191258f6bca7f0800000000000000
+      internalID: -599903472701596993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb68b90ae664d8ba0800000000000000
+      internalID: -6085130080552778053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_11
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4733236ef4ecdf00800000000000000
+      internalID: 1143040186681341771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_12
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92420616443ad85e0800000000000000
+      internalID: -1905687553221057495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_13
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dc258faa034c340800000000000000
+      internalID: 4883081406845209868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_14
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d947b5d858b4f86f0800000000000000
+      internalID: -680241981735340899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_15
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd9954331b0f67b0800000000000000
+      internalID: -5228948465243283976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_16
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec12f0d9930cff70800000000000000
+      internalID: 9222250096118340836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_17
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1325
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148d9cedc1528f0c0800000000000000
+      internalID: -4541839418276063167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f132872f0f2c55b40800000000000000
+      internalID: 5428459265980900127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_19
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a36e9ce2afd420c0800000000000000
+      internalID: -4601307028418305118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_20
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7555f30589f2df1f0800000000000000
+      internalID: -1009598410233260713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_21
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f256d8e7deb8b290800000000000000
+      internalID: -7874334113923706122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_22
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca19790144be7c20800000000000000
+      internalID: 3206198176159177422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_23
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039db016d745d88d0800000000000000
+      internalID: -2842522892325103312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_24
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54682f32078a7470800000000000000
+      internalID: 8393169299277636698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_25
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75c830ddb38cd7d0800000000000000
+      internalID: -2892292009413261958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_26
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 964
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c64be2af3803a80800000000000000
+      internalID: -8489140187044746204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_27
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 603
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bece2c729570880800000000000000
+      internalID: -8644842932405474510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_28
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 603
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6017803896c942220800000000000000
+      internalID: 2460263273435001094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_happy2_29
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 603
+        width: 196
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc71088d26df4f0800000000000000
+      internalID: -793369277345837685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PK_happy2_0: -3111228480834978955
+      PK_happy2_1: -8842316283100309539
+      PK_happy2_10: -6085130080552778053
+      PK_happy2_11: 1143040186681341771
+      PK_happy2_12: -1905687553221057495
+      PK_happy2_13: 4883081406845209868
+      PK_happy2_14: -680241981735340899
+      PK_happy2_15: -5228948465243283976
+      PK_happy2_16: 9222250096118340836
+      PK_happy2_17: -4541839418276063167
+      PK_happy2_18: 5428459265980900127
+      PK_happy2_19: -4601307028418305118
+      PK_happy2_2: -4117163219139596823
+      PK_happy2_20: -1009598410233260713
+      PK_happy2_21: -7874334113923706122
+      PK_happy2_22: 3206198176159177422
+      PK_happy2_23: -2842522892325103312
+      PK_happy2_24: 8393169299277636698
+      PK_happy2_25: -2892292009413261958
+      PK_happy2_26: -8489140187044746204
+      PK_happy2_27: -8644842932405474510
+      PK_happy2_28: 2460263273435001094
+      PK_happy2_29: -793369277345837685
+      PK_happy2_3: -7713833110129189000
+      PK_happy2_4: -6850360068376643550
+      PK_happy2_5: -687763236662872244
+      PK_happy2_6: -7608516678849919473
+      PK_happy2_7: -2721221905490769878
+      PK_happy2_8: 6640632493916896246
+      PK_happy2_9: -599903472701596993
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

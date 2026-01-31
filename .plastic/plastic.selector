@@ -1,0 +1,4 @@
+repository "MaskShopSim/MaskShopSim@18966806090033@cloud"
+  path "/"
+    br "/main"
+    co "/main"

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 185c5af74483b46439fe170819da4d5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4752618062144052892
+    second: june_idle_0
+  - first:
+      213: -4191947814439274816
+    second: june_idle_1
+  - first:
+      213: -4759408733698170938
+    second: june_idle_2
+  - first:
+      213: -3760059325599252523
+    second: june_idle_3
+  - first:
+      213: -6483835491108342867
+    second: june_idle_4
+  - first:
+      213: 1703737978051529416
+    second: june_idle_5
+  - first:
+      213: -4532066034707317304
+    second: june_idle_6
+  - first:
+      213: 8562874325457696712
+    second: june_idle_7
+  - first:
+      213: -8669832715535283185
+    second: june_idle_8
+  - first:
+      213: 3444811554965092141
+    second: june_idle_9
+  - first:
+      213: -2290535642172692960
+    second: june_idle_10
+  - first:
+      213: 7445888175550648007
+    second: june_idle_11
+  - first:
+      213: -6881642784224840603
+    second: june_idle_12
+  - first:
+      213: -6062006146518382212
+    second: june_idle_13
+  - first:
+      213: 7367200261179820379
+    second: june_idle_14
+  - first:
+      213: 5430997625901288969
+    second: june_idle_15
+  - first:
+      213: 153038729892483676
+    second: june_idle_16
+  - first:
+      213: -2051336306907225193
+    second: june_idle_17
+  - first:
+      213: -7535264165343611756
+    second: june_idle_18
+  - first:
+      213: -2942552218460066550
+    second: june_idle_19
+  - first:
+      213: -1139917522082328611
+    second: june_idle_20
+  - first:
+      213: 9017357346206220636
+    second: june_idle_21
+  - first:
+      213: 829826042517807949
+    second: june_idle_22
+  - first:
+      213: 5840335377191209973
+    second: june_idle_23
+  - first:
+      213: 7870008098447165801
+    second: june_idle_24
+  - first:
+      213: -1775350973558430802
+    second: june_idle_25
+  - first:
+      213: -7251020921573301285
+    second: june_idle_26
+  - first:
+      213: -7992962626534877713
+    second: june_idle_27
+  - first:
+      213: -6338318320580134542
+    second: june_idle_28
+  - first:
+      213: 4906257674860668461
+    second: june_idle_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: june_idle_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4616ccc8d0f4b0eb0800000000000000
+      internalID: -4752618062144052892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c63f533ca533d5c0800000000000000
+      internalID: -4191947814439274816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_2
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf570f19fe23fdb0800000000000000
+      internalID: -4759408733698170938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_3
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dff24b07f591dbc0800000000000000
+      internalID: -3760059325599252523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_4
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3ba6249f9c406a0800000000000000
+      internalID: -6483835491108342867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_5
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca8a1c0aa4e4a710800000000000000
+      internalID: 1703737978051529416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd38ae04fdda11c0800000000000000
+      internalID: -4532066034707317304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7f739b4d075d670800000000000000
+      internalID: 8562874325457696712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_8
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c857874119ea780800000000000000
+      internalID: -8669832715535283185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_9
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27fadb9bdd6ecf20800000000000000
+      internalID: 3444811554965092141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_10
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1660
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026ecee18f16630e0800000000000000
+      internalID: -2290535642172692960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_11
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce4afc78db155760800000000000000
+      internalID: 7445888175550648007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_12
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564f527295e7f70a0800000000000000
+      internalID: -6881642784224840603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_13
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c798982178d6fdba0800000000000000
+      internalID: -6062006146518382212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_14
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59c9ccba9d8d3660800000000000000
+      internalID: 7367200261179820379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_15
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e06dbe097ce5b40800000000000000
+      internalID: 5430997625901288969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_16
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c525e1cf9e3bf1200800000000000000
+      internalID: 153038729892483676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_17
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793eeef4f703883e0800000000000000
+      internalID: -2051336306907225193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494b6f74a2d5d6790800000000000000
+      internalID: -7535264165343611756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d66adf854f927d0800000000000000
+      internalID: -2942552218460066550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf0a0f9d033e20f0800000000000000
+      internalID: -1139917522082328611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1272
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c518169fab6142d70800000000000000
+      internalID: 9017357346206220636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_22
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4364a99362248b00800000000000000
+      internalID: 829826042517807949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb01a6051a0d0150800000000000000
+      internalID: 5840335377191209973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_24
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969046f1ba2e73d60800000000000000
+      internalID: 7870008098447165801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_25
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3e76d12bfac57e0800000000000000
+      internalID: -1775350973558430802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_26
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3a2bea3e23f5b90800000000000000
+      internalID: -7251020921573301285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_27
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe55a66f6da431190800000000000000
+      internalID: -7992962626534877713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279787cb115c908a0800000000000000
+      internalID: -6338318320580134542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 884
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26aa9e5c57861440800000000000000
+      internalID: 4906257674860668461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5103a579fc13c894e94e84aeb952adbe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      june_idle_0: -4752618062144052892
+      june_idle_1: -4191947814439274816
+      june_idle_10: -2290535642172692960
+      june_idle_11: 7445888175550648007
+      june_idle_12: -6881642784224840603
+      june_idle_13: -6062006146518382212
+      june_idle_14: 7367200261179820379
+      june_idle_15: 5430997625901288969
+      june_idle_16: 153038729892483676
+      june_idle_17: -2051336306907225193
+      june_idle_18: -7535264165343611756
+      june_idle_19: -2942552218460066550
+      june_idle_2: -4759408733698170938
+      june_idle_20: -1139917522082328611
+      june_idle_21: 9017357346206220636
+      june_idle_22: 829826042517807949
+      june_idle_23: 5840335377191209973
+      june_idle_24: 7870008098447165801
+      june_idle_25: -1775350973558430802
+      june_idle_26: -7251020921573301285
+      june_idle_27: -7992962626534877713
+      june_idle_28: -6338318320580134542
+      june_idle_29: 4906257674860668461
+      june_idle_3: -3760059325599252523
+      june_idle_4: -6483835491108342867
+      june_idle_5: 1703737978051529416
+      june_idle_6: -4532066034707317304
+      june_idle_7: 8562874325457696712
+      june_idle_8: -8669832715535283185
+      june_idle_9: 3444811554965092141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

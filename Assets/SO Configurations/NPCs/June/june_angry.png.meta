@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: b11e85f8ac8e7bf49919743ab75514b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4294046530251918956
+    second: june_angry_0
+  - first:
+      213: 2641175107386616259
+    second: june_angry_1
+  - first:
+      213: -1277370318700251535
+    second: june_angry_2
+  - first:
+      213: -8176117851992923207
+    second: june_angry_3
+  - first:
+      213: 3174331979394740923
+    second: june_angry_4
+  - first:
+      213: -6346837050647985370
+    second: june_angry_5
+  - first:
+      213: 26750974656661279
+    second: june_angry_6
+  - first:
+      213: -3416604468786247577
+    second: june_angry_7
+  - first:
+      213: -1772298710335099717
+    second: june_angry_8
+  - first:
+      213: -2052855406108001351
+    second: june_angry_9
+  - first:
+      213: -2641940614047683152
+    second: june_angry_10
+  - first:
+      213: -1930461511333232738
+    second: june_angry_11
+  - first:
+      213: -1191753906000501895
+    second: june_angry_12
+  - first:
+      213: 1355094377777587217
+    second: june_angry_13
+  - first:
+      213: 812636338519526048
+    second: june_angry_14
+  - first:
+      213: -496155398296276790
+    second: june_angry_15
+  - first:
+      213: 1997118449293538360
+    second: june_angry_16
+  - first:
+      213: -8901366726249821983
+    second: june_angry_17
+  - first:
+      213: 2526705499854562551
+    second: june_angry_18
+  - first:
+      213: -3828908519808627646
+    second: june_angry_19
+  - first:
+      213: 2276304100998386764
+    second: june_angry_20
+  - first:
+      213: -1502207471981383704
+    second: june_angry_21
+  - first:
+      213: 1908163480215409901
+    second: june_angry_22
+  - first:
+      213: 557164455418008056
+    second: june_angry_23
+  - first:
+      213: 1198550318929419683
+    second: june_angry_24
+  - first:
+      213: 5378948577525703915
+    second: june_angry_25
+  - first:
+      213: 7613142625411160648
+    second: june_angry_26
+  - first:
+      213: 4265854863233109735
+    second: june_angry_27
+  - first:
+      213: -6954487151659527883
+    second: june_angry_28
+  - first:
+      213: 2688317439829968281
+    second: june_angry_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: june_angry_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e0aa48194879b30800000000000000
+      internalID: 4294046530251918956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9226144c657a420800000000000000
+      internalID: 2641175107386616259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1767e33867ed54ee0800000000000000
+      internalID: -1277370318700251535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_3
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b36b3ee128988e80800000000000000
+      internalID: -8176117851992923207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_4
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb27cfeed1e7d0c20800000000000000
+      internalID: 3174331979394740923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623c6d454518be7a0800000000000000
+      internalID: -6346837050647985370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_6
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f174ec5aed90f5000800000000000000
+      internalID: 26750974656661279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_7
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768cbfb6658c590d0800000000000000
+      internalID: -3416604468786247577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_8
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbce79686b78767e0800000000000000
+      internalID: -1772298710335099717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_9
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb31b772eac283e0800000000000000
+      internalID: -2052855406108001351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_10
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bda2065201f55bd0800000000000000
+      internalID: -2641940614047683152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f3b64cb7f9535e0800000000000000
+      internalID: -1930461511333232738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_12
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973e72df22a067fe0800000000000000
+      internalID: -1191753906000501895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_13
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114ef8038234ec210800000000000000
+      internalID: 1355094377777587217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_14
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aac701c170174b00800000000000000
+      internalID: 812636338519526048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_15
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac078234b4d4d19f0800000000000000
+      internalID: -496155398296276790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_16
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834358006a037bb10800000000000000
+      internalID: 1997118449293538360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_17
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8c56abf1ef77480800000000000000
+      internalID: -8901366726249821983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_18
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f46bdad349a01320800000000000000
+      internalID: 2526705499854562551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_19
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c0757dcfbfcdac0800000000000000
+      internalID: -3828908519808627646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_20
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4416ccf48e079f10800000000000000
+      internalID: 2276304100998386764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_21
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efac956346172be0800000000000000
+      internalID: -1502207471981383704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_22
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4dc9b43982b7a10800000000000000
+      internalID: 1908163480215409901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f11aa6ce127bb700800000000000000
+      internalID: 557164455418008056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_24
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad18353a2b12a010800000000000000
+      internalID: 1198550318929419683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_25
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4238c7b3dd5aa40800000000000000
+      internalID: 5378948577525703915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_26
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a5404b1e057a960800000000000000
+      internalID: 7613142625411160648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_27
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eec16a856c533b30800000000000000
+      internalID: 4265854863233109735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_28
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531d05238c2bc7f90800000000000000
+      internalID: -6954487151659527883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_angry_29
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9958d8cd772de4520800000000000000
+      internalID: 2688317439829968281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59065122f2258e94c828105ad607031d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      june_angry_0: 4294046530251918956
+      june_angry_1: 2641175107386616259
+      june_angry_10: -2641940614047683152
+      june_angry_11: -1930461511333232738
+      june_angry_12: -1191753906000501895
+      june_angry_13: 1355094377777587217
+      june_angry_14: 812636338519526048
+      june_angry_15: -496155398296276790
+      june_angry_16: 1997118449293538360
+      june_angry_17: -8901366726249821983
+      june_angry_18: 2526705499854562551
+      june_angry_19: -3828908519808627646
+      june_angry_2: -1277370318700251535
+      june_angry_20: 2276304100998386764
+      june_angry_21: -1502207471981383704
+      june_angry_22: 1908163480215409901
+      june_angry_23: 557164455418008056
+      june_angry_24: 1198550318929419683
+      june_angry_25: 5378948577525703915
+      june_angry_26: 7613142625411160648
+      june_angry_27: 4265854863233109735
+      june_angry_28: -6954487151659527883
+      june_angry_29: 2688317439829968281
+      june_angry_3: -8176117851992923207
+      june_angry_4: 3174331979394740923
+      june_angry_5: -6346837050647985370
+      june_angry_6: 26750974656661279
+      june_angry_7: -3416604468786247577
+      june_angry_8: -1772298710335099717
+      june_angry_9: -2052855406108001351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5466451557137584884f67f0d3b72fb1, type: 3}
+  m_Name: CrumpledPaper
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: crumpled_paper
+  icon: {fileID: -7526885046420231822, guid: 6d9f995f82da33b4682515d90852e298, type: 3}
+  buttonIcon: {fileID: -7526885046420231822, guid: 6d9f995f82da33b4682515d90852e298, type: 3}
+  worldPrefab: {fileID: 1618407468318536796, guid: efa1495cbdf9bf641896b421c5728646, type: 3}

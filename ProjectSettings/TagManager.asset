@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - BehindNPC
+  - NPC
+  - FrontOfNPC
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BehindNPC
+    uniqueID: 2741007627
+    locked: 0
+  - name: NPC
+    uniqueID: 3779122177
+    locked: 0
+  - name: FrontOfNPC
+    uniqueID: 1764100085
+    locked: 0
+  - name: Work Station Background
+    uniqueID: 2350444247
+    locked: 0
+  - name: Mask Base
+    uniqueID: 4058301179
+    locked: 0
+  - name: Mask Accessory
+    uniqueID: 757901263
+    locked: 0
+  - name: UI
+    uniqueID: 1164086147
+    locked: 0
+  m_RenderingLayers:
+  - Default

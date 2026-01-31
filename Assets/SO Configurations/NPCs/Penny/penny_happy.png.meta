@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: c52b253ae2e1bc74fa4affedc5276b31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4849851592752036844
+    second: penny_happy_0
+  - first:
+      213: 8496029554998605642
+    second: penny_happy_1
+  - first:
+      213: -6341081665088087355
+    second: penny_happy_2
+  - first:
+      213: -5791819056470144087
+    second: penny_happy_3
+  - first:
+      213: -8035802782458043405
+    second: penny_happy_4
+  - first:
+      213: 2813728509876571386
+    second: penny_happy_5
+  - first:
+      213: 8840222567100526035
+    second: penny_happy_6
+  - first:
+      213: -6288635279078289490
+    second: penny_happy_7
+  - first:
+      213: 4426936264102521142
+    second: penny_happy_8
+  - first:
+      213: -715560395282927279
+    second: penny_happy_9
+  - first:
+      213: 7601966774532189700
+    second: penny_happy_10
+  - first:
+      213: -9159380399584998893
+    second: penny_happy_11
+  - first:
+      213: -8823700509195302494
+    second: penny_happy_12
+  - first:
+      213: 1077917016158860363
+    second: penny_happy_13
+  - first:
+      213: 6798509143542685189
+    second: penny_happy_14
+  - first:
+      213: 7528064855947036463
+    second: penny_happy_15
+  - first:
+      213: 5950707928527226361
+    second: penny_happy_16
+  - first:
+      213: 8392713064440117519
+    second: penny_happy_17
+  - first:
+      213: 1440974048059294781
+    second: penny_happy_18
+  - first:
+      213: 4946880178593586426
+    second: penny_happy_19
+  - first:
+      213: 1411902082054759537
+    second: penny_happy_20
+  - first:
+      213: -7170690241453063381
+    second: penny_happy_21
+  - first:
+      213: -5222060194795801462
+    second: penny_happy_22
+  - first:
+      213: -2074773189863881675
+    second: penny_happy_23
+  - first:
+      213: 3349692802486696041
+    second: penny_happy_24
+  - first:
+      213: 3063415871958278089
+    second: penny_happy_25
+  - first:
+      213: -6449772990776496283
+    second: penny_happy_26
+  - first:
+      213: 5061155891890561695
+    second: penny_happy_27
+  - first:
+      213: 6303287467611584537
+    second: penny_happy_28
+  - first:
+      213: 4430953681214324593
+    second: penny_happy_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penny_happy_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebf857f3522e4340800000000000000
+      internalID: 4849851592752036844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_1
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4779eacdd5f7e570800000000000000
+      internalID: 8496029554998605642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_2
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca9ea472d3fff7a0800000000000000
+      internalID: -6341081665088087355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_3
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab42c721435f9fa0800000000000000
+      internalID: -5791819056470144087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_4
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f32e72e1f71b7090800000000000000
+      internalID: -8035802782458043405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_5
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc05950c2f5c0720800000000000000
+      internalID: 2813728509876571386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_6
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd2b675697ceaa70800000000000000
+      internalID: 8840222567100526035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_7
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf8c8448874ab8a0800000000000000
+      internalID: -6288635279078289490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_8
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6392029c313af6d30800000000000000
+      internalID: 4426936264102521142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_9
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151b2d79c91d116f0800000000000000
+      internalID: -715560395282927279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_10
+      rect:
+        serializedVersion: 2
+        x: 2787
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e2056218c9f7960800000000000000
+      internalID: 7601966774532189700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_11
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a8f081e0853e080800000000000000
+      internalID: -9159380399584998893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_12
+      rect:
+        serializedVersion: 2
+        x: 3343
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a90bf8032beb8580800000000000000
+      internalID: -8823700509195302494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_13
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b447f7da0d785fe00800000000000000
+      internalID: 1077917016158860363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_14
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e5b17cb08295e50800000000000000
+      internalID: 6798509143542685189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_15
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2743d0e91f097860800000000000000
+      internalID: 7528064855947036463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_16
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f547f13559259250800000000000000
+      internalID: 5950707928527226361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_17
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09bbbbc018e87470800000000000000
+      internalID: 8392713064440117519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_18
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d348129134e5ff310800000000000000
+      internalID: 1440974048059294781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_19
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcdd7f0059d6a440800000000000000
+      internalID: 4946880178593586426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_20
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174228a8675189310800000000000000
+      internalID: 1411902082054759537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_21
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2384d3a7379c7c90800000000000000
+      internalID: -7170690241453063381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_22
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a843d75abe38787b0800000000000000
+      internalID: -5222060194795801462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_23
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534c8a4c6cce433e0800000000000000
+      internalID: -2074773189863881675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_24
+      rect:
+        serializedVersion: 2
+        x: 2787
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968f6ee3bdf7c7e20800000000000000
+      internalID: 3349692802486696041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_25
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfdd5f3180738a20800000000000000
+      internalID: 3063415871958278089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_26
+      rect:
+        serializedVersion: 2
+        x: 3343
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fabd223adcd76a0800000000000000
+      internalID: -6449772990776496283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_27
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f922301f776dc3640800000000000000
+      internalID: 5061155891890561695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 739
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918f8283e86c97750800000000000000
+      internalID: 6303287467611584537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_happy_29
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 739
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f3df895e8ed7d30800000000000000
+      internalID: 4430953681214324593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a3c25afca92e1774cbb0fa77447481d6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      penny_happy_0: 4849851592752036844
+      penny_happy_1: 8496029554998605642
+      penny_happy_10: 7601966774532189700
+      penny_happy_11: -9159380399584998893
+      penny_happy_12: -8823700509195302494
+      penny_happy_13: 1077917016158860363
+      penny_happy_14: 6798509143542685189
+      penny_happy_15: 7528064855947036463
+      penny_happy_16: 5950707928527226361
+      penny_happy_17: 8392713064440117519
+      penny_happy_18: 1440974048059294781
+      penny_happy_19: 4946880178593586426
+      penny_happy_2: -6341081665088087355
+      penny_happy_20: 1411902082054759537
+      penny_happy_21: -7170690241453063381
+      penny_happy_22: -5222060194795801462
+      penny_happy_23: -2074773189863881675
+      penny_happy_24: 3349692802486696041
+      penny_happy_25: 3063415871958278089
+      penny_happy_26: -6449772990776496283
+      penny_happy_27: 5061155891890561695
+      penny_happy_28: 6303287467611584537
+      penny_happy_29: 4430953681214324593
+      penny_happy_3: -5791819056470144087
+      penny_happy_4: -8035802782458043405
+      penny_happy_5: 2813728509876571386
+      penny_happy_6: 8840222567100526035
+      penny_happy_7: -6288635279078289490
+      penny_happy_8: 4426936264102521142
+      penny_happy_9: -715560395282927279
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

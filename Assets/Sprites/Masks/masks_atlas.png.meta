@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 491c5d3ad20c1f14ca1f2c5cb029ac8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7885149948121395421
+    second: masks_atlas_0
+  - first:
+      213: -272044005644822308
+    second: masks_atlas_1
+  - first:
+      213: -5080330606004850555
+    second: masks_atlas_2
+  - first:
+      213: 239382493250617582
+    second: masks_atlas_3
+  - first:
+      213: 719675347173614758
+    second: masks_atlas_4
+  - first:
+      213: 4344807237333009285
+    second: masks_atlas_5
+  - first:
+      213: -8987808017536995951
+    second: masks_atlas_6
+  - first:
+      213: 3912757037168534988
+    second: masks_atlas_7
+  - first:
+      213: -3383435793359674654
+    second: masks_atlas_8
+  - first:
+      213: 1784791661591287226
+    second: masks_atlas_9
+  - first:
+      213: -6146110303243958492
+    second: masks_atlas_10
+  - first:
+      213: -7844415231997798377
+    second: masks_atlas_11
+  - first:
+      213: 3575853649573162655
+    second: masks_atlas_12
+  - first:
+      213: -2134570640852279166
+    second: masks_atlas_13
+  - first:
+      213: -3268358642657333889
+    second: masks_atlas_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: masks_atlas_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1527
+        width: 507
+        height: 485
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0377ab91ead6d60800000000000000
+      internalID: 7885149948121395421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_1
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1540
+        width: 506
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd814401b61893cf0800000000000000
+      internalID: -272044005644822308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_2
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 1558
+        width: 489
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58039870b3a0f79b0800000000000000
+      internalID: -5080330606004850555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1021
+        width: 505
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee086abfb15725300800000000000000
+      internalID: 239382493250617582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_4
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1021
+        width: 380
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4a3ed4aecccf900800000000000000
+      internalID: 719675347173614758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_5
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 1029
+        width: 407
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583c7ce992bdb4c30800000000000000
+      internalID: 4344807237333009285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_6
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 1057
+        width: 423
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dac4d3a34e44380800000000000000
+      internalID: -8987808017536995951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 521
+        width: 492
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc527dc6bc7ec4630800000000000000
+      internalID: 3912757037168534988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_8
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 494
+        width: 422
+        height: 500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e26478721f9b01d0800000000000000
+      internalID: -3383435793359674654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_9
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 546
+        width: 447
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab55a3b5f8ad4c810800000000000000
+      internalID: 1784791661591287226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_10
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 556
+        width: 437
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42786c02e31a4baa0800000000000000
+      internalID: -6146110303243958492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_11
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 37
+        width: 447
+        height: 457
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7189b1278e9032390800000000000000
+      internalID: -7844415231997798377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_12
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 75
+        width: 454
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ea797d2fbff9130800000000000000
+      internalID: 3575853649573162655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_13
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 93
+        width: 463
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280a504cf4b7062e0800000000000000
+      internalID: -2134570640852279166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_atlas_14
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 120
+        width: 441
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de4d9812574a2d0800000000000000
+      internalID: -3268358642657333889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      masks_atlas_0: 7885149948121395421
+      masks_atlas_1: -272044005644822308
+      masks_atlas_10: -6146110303243958492
+      masks_atlas_11: -7844415231997798377
+      masks_atlas_12: 3575853649573162655
+      masks_atlas_13: -2134570640852279166
+      masks_atlas_14: -3268358642657333889
+      masks_atlas_2: -5080330606004850555
+      masks_atlas_3: 239382493250617582
+      masks_atlas_4: 719675347173614758
+      masks_atlas_5: 4344807237333009285
+      masks_atlas_6: -8987808017536995951
+      masks_atlas_7: 3912757037168534988
+      masks_atlas_8: -3383435793359674654
+      masks_atlas_9: 1784791661591287226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

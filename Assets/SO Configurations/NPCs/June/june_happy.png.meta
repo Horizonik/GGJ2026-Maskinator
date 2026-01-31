@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 84cb6be8b2398a5488da07a586626a20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2213154774411293730
+    second: june_happy_0
+  - first:
+      213: -6540235123092641421
+    second: june_happy_1
+  - first:
+      213: -2768081941354678151
+    second: june_happy_2
+  - first:
+      213: -3075434218899574457
+    second: june_happy_3
+  - first:
+      213: -7818135940447059329
+    second: june_happy_4
+  - first:
+      213: 7541136753993933926
+    second: june_happy_5
+  - first:
+      213: -811591303645432650
+    second: june_happy_6
+  - first:
+      213: -7783639833807756667
+    second: june_happy_7
+  - first:
+      213: -7805914517603351148
+    second: june_happy_8
+  - first:
+      213: 680315318964176952
+    second: june_happy_9
+  - first:
+      213: -5780376777202986555
+    second: june_happy_10
+  - first:
+      213: 790304508776869674
+    second: june_happy_11
+  - first:
+      213: 3953950571499882126
+    second: june_happy_12
+  - first:
+      213: -6716412915258036518
+    second: june_happy_13
+  - first:
+      213: 5510900283238895851
+    second: june_happy_14
+  - first:
+      213: -129506668318275958
+    second: june_happy_15
+  - first:
+      213: -5420535554481555748
+    second: june_happy_16
+  - first:
+      213: -963535907389494522
+    second: june_happy_17
+  - first:
+      213: -1331264007324945523
+    second: june_happy_18
+  - first:
+      213: -3151548610545203502
+    second: june_happy_19
+  - first:
+      213: 696915901660149558
+    second: june_happy_20
+  - first:
+      213: 7801879586378834152
+    second: june_happy_21
+  - first:
+      213: 5523246648388794278
+    second: june_happy_22
+  - first:
+      213: -4219443370104549389
+    second: june_happy_23
+  - first:
+      213: 6371541960358690385
+    second: june_happy_24
+  - first:
+      213: 2124710904520796288
+    second: june_happy_25
+  - first:
+      213: 5993397688322428712
+    second: june_happy_26
+  - first:
+      213: 8360368598819774499
+    second: june_happy_27
+  - first:
+      213: -4620805875699797402
+    second: june_happy_28
+  - first:
+      213: 1058706453508543050
+    second: june_happy_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: june_happy_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224beb1aa84b6be10800000000000000
+      internalID: 2213154774411293730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da6f36c18c1154741917ff18b42661d3
+      internalID: -6540235123092641421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6e202d01f7bfb4ea3de12718098073
+      internalID: -2768081941354678151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_3
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c713af8a50813647ba0f537795e9fc2
+      internalID: -3075434218899574457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_4
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6b0845ba70c1448963ccad25e6347d
+      internalID: -7818135940447059329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b1dbc709dce1549887c5b95ff29555
+      internalID: 7541136753993933926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_6
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545992f595769be4e99b5820790cb7fb
+      internalID: -811591303645432650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_7
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7b41f97678ce7448574638244ef19a
+      internalID: -7783639833807756667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_8
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9290c4aacd0d55c4c9d6b9afe6c2f359
+      internalID: -7805914517603351148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_9
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43c7e88205ffded4d9922d10ccab1db3
+      internalID: 680315318964176952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_10
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1659
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560e97e3d4ba80d4b9694ea0df0e22b1
+      internalID: -5780376777202986555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e9961d302977f745a2041735e10d813
+      internalID: 790304508776869674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_12
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d75181297d55304da15b369f9bf62e6
+      internalID: 3953950571499882126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_13
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd1ec089dcbf434bbf3b13253253365
+      internalID: -6716412915258036518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_14
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7327e9da1bc725743af7e6df4e61a1d5
+      internalID: 5510900283238895851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_15
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490d079a660792f4c97f8fa29aa57719
+      internalID: -129506668318275958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_16
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4f91fe3233c5049ba5819c9efba19b
+      internalID: -5420535554481555748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_17
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257f35c3e77842c4b9b7c44dbf73ece9
+      internalID: -963535907389494522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_18
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1372fa2ac56a8bf4bad817d77cb12d65
+      internalID: -1331264007324945523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_19
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8e5e236afcc7045adf40ef955d75bd
+      internalID: -3151548610545203502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_20
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5875bddb6790947816aae88e948bb2
+      internalID: 696915901660149558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_21
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1270
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5782d1153756eaf45a44f528dab98c1c
+      internalID: 7801879586378834152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_22
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e90ad61eaebee448ab5c203b086ccfb
+      internalID: 5523246648388794278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e21b74b422be9e0439474a2a1ba579c6
+      internalID: -4219443370104549389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_24
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33df5ac54ba346f46945e794dda16d26
+      internalID: 6371541960358690385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_25
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a21731e1a176ce44d9b31bc7ffb7f24c
+      internalID: 2124710904520796288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_26
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48e8fc8b3c89f9438fc6eb582bd085a
+      internalID: 5993397688322428712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_27
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a8b90ca7b3e9514e9855d9a79d07d50
+      internalID: 8360368598819774499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_28
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb5937256a15cd48b50f8c0794e27f2
+      internalID: -4620805875699797402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: june_happy_29
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 881
+        width: 172
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93dc5ce373d468498ac6e1855fbc3e9
+      internalID: 1058706453508543050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 681dd664ea724ee4a993d60bd4d1ba7b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      june_happy_0: 2213154774411293730
+      june_happy_1: -6540235123092641421
+      june_happy_10: -5780376777202986555
+      june_happy_11: 790304508776869674
+      june_happy_12: 3953950571499882126
+      june_happy_13: -6716412915258036518
+      june_happy_14: 5510900283238895851
+      june_happy_15: -129506668318275958
+      june_happy_16: -5420535554481555748
+      june_happy_17: -963535907389494522
+      june_happy_18: -1331264007324945523
+      june_happy_19: -3151548610545203502
+      june_happy_2: -2768081941354678151
+      june_happy_20: 696915901660149558
+      june_happy_21: 7801879586378834152
+      june_happy_22: 5523246648388794278
+      june_happy_23: -4219443370104549389
+      june_happy_24: 6371541960358690385
+      june_happy_25: 2124710904520796288
+      june_happy_26: 5993397688322428712
+      june_happy_27: 8360368598819774499
+      june_happy_28: -4620805875699797402
+      june_happy_29: 1058706453508543050
+      june_happy_3: -3075434218899574457
+      june_happy_4: -7818135940447059329
+      june_happy_5: 7541136753993933926
+      june_happy_6: -811591303645432650
+      june_happy_7: -7783639833807756667
+      june_happy_8: -7805914517603351148
+      june_happy_9: 680315318964176952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
