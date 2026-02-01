@@ -1,0 +1,2860 @@
+fileFormatVersion: 2
+guid: 4fa3b045411dc8c42a316602c7a16c9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5064177876800502819
+    second: masks_anim_first_0
+  - first:
+      213: 8543181132134162093
+    second: masks_anim_first_1
+  - first:
+      213: -2872212368715516233
+    second: masks_anim_first_2
+  - first:
+      213: 1413503211817312129
+    second: masks_anim_first_3
+  - first:
+      213: -6077682919609667856
+    second: masks_anim_first_4
+  - first:
+      213: -7052493250881480101
+    second: masks_anim_first_5
+  - first:
+      213: -5612173980114783110
+    second: masks_anim_first_6
+  - first:
+      213: 1503984043074804398
+    second: masks_anim_first_7
+  - first:
+      213: 2119203262347451268
+    second: masks_anim_first_8
+  - first:
+      213: 5003132940189822257
+    second: masks_anim_first_9
+  - first:
+      213: -99931426097996686
+    second: masks_anim_first_10
+  - first:
+      213: 889121335339267508
+    second: masks_anim_first_11
+  - first:
+      213: -3641023646534497096
+    second: masks_anim_first_12
+  - first:
+      213: 8734552836645192855
+    second: masks_anim_first_13
+  - first:
+      213: 1054025972370089695
+    second: masks_anim_first_14
+  - first:
+      213: 66650815200039444
+    second: masks_anim_first_15
+  - first:
+      213: 3634200627253534236
+    second: masks_anim_first_16
+  - first:
+      213: 7293127664980042590
+    second: masks_anim_first_17
+  - first:
+      213: 2079267268970298835
+    second: masks_anim_first_18
+  - first:
+      213: -4393031191933517484
+    second: masks_anim_first_19
+  - first:
+      213: 3874384770292981363
+    second: masks_anim_first_20
+  - first:
+      213: -7518929012157694624
+    second: masks_anim_first_21
+  - first:
+      213: -7658763860289626082
+    second: masks_anim_first_22
+  - first:
+      213: 21807155928948047
+    second: masks_anim_first_23
+  - first:
+      213: -925422278033748857
+    second: masks_anim_first_24
+  - first:
+      213: 4961795438825983742
+    second: masks_anim_first_25
+  - first:
+      213: 6503550620970136510
+    second: masks_anim_first_26
+  - first:
+      213: 832652874621326917
+    second: masks_anim_first_27
+  - first:
+      213: 4902198374464317494
+    second: masks_anim_first_28
+  - first:
+      213: 2882188963061909117
+    second: masks_anim_first_29
+  - first:
+      213: -7078393795030221261
+    second: masks_anim_first_30
+  - first:
+      213: -6893210148436570460
+    second: masks_anim_first_31
+  - first:
+      213: 7595590447713072568
+    second: masks_anim_first_32
+  - first:
+      213: -239034015684253449
+    second: masks_anim_first_33
+  - first:
+      213: 6238211390132046212
+    second: masks_anim_first_34
+  - first:
+      213: 8906699452200009537
+    second: masks_anim_first_35
+  - first:
+      213: 5950125030211823373
+    second: masks_anim_first_36
+  - first:
+      213: -7173674316461545193
+    second: masks_anim_first_37
+  - first:
+      213: 5105121369684348922
+    second: masks_anim_first_38
+  - first:
+      213: 5798477721602853338
+    second: masks_anim_first_39
+  - first:
+      213: -3858829886458423498
+    second: masks_anim_first_40
+  - first:
+      213: -3641348357121396173
+    second: masks_anim_first_41
+  - first:
+      213: 2243153078390276443
+    second: masks_anim_first_42
+  - first:
+      213: 3188966668385789253
+    second: masks_anim_first_43
+  - first:
+      213: -9170927185122308376
+    second: masks_anim_first_44
+  - first:
+      213: 3519427011644503174
+    second: masks_anim_first_45
+  - first:
+      213: -2749131840011201288
+    second: masks_anim_first_46
+  - first:
+      213: 4524903119112807074
+    second: masks_anim_first_47
+  - first:
+      213: 6918600309104613578
+    second: masks_anim_first_48
+  - first:
+      213: 679616851441911559
+    second: masks_anim_first_49
+  - first:
+      213: -6521606143934901185
+    second: masks_anim_first_50
+  - first:
+      213: -2634615009527933516
+    second: masks_anim_first_51
+  - first:
+      213: -1983409514376500744
+    second: masks_anim_first_52
+  - first:
+      213: -3858756881474220863
+    second: masks_anim_first_53
+  - first:
+      213: 7810031567332869591
+    second: masks_anim_first_54
+  - first:
+      213: 5790424949195187619
+    second: masks_anim_first_55
+  - first:
+      213: 3824128252282557826
+    second: masks_anim_first_56
+  - first:
+      213: -226327444156722615
+    second: masks_anim_first_57
+  - first:
+      213: 340326405278356237
+    second: masks_anim_first_58
+  - first:
+      213: 5785745020928827532
+    second: masks_anim_first_59
+  - first:
+      213: -7214491619777738153
+    second: masks_anim_first_60
+  - first:
+      213: 1235997470782588014
+    second: masks_anim_first_61
+  - first:
+      213: 7572685770511523024
+    second: masks_anim_first_62
+  - first:
+      213: 181359169112398803
+    second: masks_anim_first_63
+  - first:
+      213: -402365493087835103
+    second: masks_anim_first_64
+  - first:
+      213: 2265777906339556534
+    second: masks_anim_first_65
+  - first:
+      213: 5203414345979281225
+    second: masks_anim_first_66
+  - first:
+      213: -420952196491714847
+    second: masks_anim_first_67
+  - first:
+      213: 3189727515583371600
+    second: masks_anim_first_68
+  - first:
+      213: 5184291988496150930
+    second: masks_anim_first_69
+  - first:
+      213: -2335654957450456466
+    second: masks_anim_first_70
+  - first:
+      213: -4452703153955971907
+    second: masks_anim_first_71
+  - first:
+      213: -8141933654711795710
+    second: masks_anim_first_72
+  - first:
+      213: -2432473867428580738
+    second: masks_anim_first_73
+  - first:
+      213: 359057432921056061
+    second: masks_anim_first_74
+  - first:
+      213: -7438111596529579320
+    second: masks_anim_first_75
+  - first:
+      213: 5639040681382336557
+    second: masks_anim_first_76
+  - first:
+      213: 6951946617239857186
+    second: masks_anim_first_77
+  - first:
+      213: -8746750561357817370
+    second: masks_anim_first_78
+  - first:
+      213: 990751488158370281
+    second: masks_anim_first_79
+  - first:
+      213: 4454783863907784251
+    second: masks_anim_first_80
+  - first:
+      213: -4852024753132855783
+    second: masks_anim_first_81
+  - first:
+      213: -3346191135683294822
+    second: masks_anim_first_82
+  - first:
+      213: -4590645114438804989
+    second: masks_anim_first_83
+  - first:
+      213: -7865027733435026989
+    second: masks_anim_first_84
+  - first:
+      213: 7994114728971393964
+    second: masks_anim_first_85
+  - first:
+      213: 7164873636788067605
+    second: masks_anim_first_86
+  - first:
+      213: -5595293571498376970
+    second: masks_anim_first_87
+  - first:
+      213: 8885441492443406896
+    second: masks_anim_first_88
+  - first:
+      213: 6074028031689449159
+    second: masks_anim_first_89
+  - first:
+      213: 4744098889382093728
+    second: masks_anim_first_90
+  - first:
+      213: -3304225804678786470
+    second: masks_anim_first_91
+  - first:
+      213: 8525447921327216821
+    second: masks_anim_first_92
+  - first:
+      213: 2110291982081104834
+    second: masks_anim_first_93
+  - first:
+      213: 2691349708157995486
+    second: masks_anim_first_94
+  - first:
+      213: 7932402541537836863
+    second: masks_anim_first_95
+  - first:
+      213: -3670554532833784780
+    second: masks_anim_first_96
+  - first:
+      213: 4088034250081287774
+    second: masks_anim_first_97
+  - first:
+      213: 2687624429911107375
+    second: masks_anim_first_98
+  - first:
+      213: 6166614855507463030
+    second: masks_anim_first_99
+  - first:
+      213: 3457126059555424798
+    second: masks_anim_first_100
+  - first:
+      213: -4263675502688204404
+    second: masks_anim_first_101
+  - first:
+      213: -2993297379777852512
+    second: masks_anim_first_102
+  - first:
+      213: -4260897007766267864
+    second: masks_anim_first_103
+  - first:
+      213: -8295535082230865115
+    second: masks_anim_first_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: masks_anim_first_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 7500
+        width: 631
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd30aed5d0d68b9b0800000000000000
+      internalID: -5064177876800502819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_1
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 7500
+        width: 632
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae1da8d9f97f8670800000000000000
+      internalID: 8543181132134162093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_2
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 7500
+        width: 633
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b67a3b711ad328d0800000000000000
+      internalID: -2872212368715516233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_3
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 7500
+        width: 631
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f9e3d9ea5cd9310800000000000000
+      internalID: 1413503211817312129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_4
+      rect:
+        serializedVersion: 2
+        x: 2936
+        y: 7500
+        width: 632
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fee437e59bb7aba0800000000000000
+      internalID: -6077682919609667856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_5
+      rect:
+        serializedVersion: 2
+        x: 3659
+        y: 7500
+        width: 633
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a9e5801c2802e90800000000000000
+      internalID: -7052493250881480101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_6
+      rect:
+        serializedVersion: 2
+        x: 4383
+        y: 7500
+        width: 631
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a747199ef7d8d12b0800000000000000
+      internalID: -5612173980114783110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_7
+      rect:
+        serializedVersion: 2
+        x: 5105
+        y: 7500
+        width: 632
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa545bc4893fd410800000000000000
+      internalID: 1503984043074804398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_8
+      rect:
+        serializedVersion: 2
+        x: 5828
+        y: 7500
+        width: 633
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b911b932ce86d10800000000000000
+      internalID: 2119203262347451268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_9
+      rect:
+        serializedVersion: 2
+        x: 6551
+        y: 7500
+        width: 632
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13de110c6e2be6540800000000000000
+      internalID: 5003132940189822257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_10
+      rect:
+        serializedVersion: 2
+        x: 7274
+        y: 7500
+        width: 632
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27cd78db5e8fc9ef0800000000000000
+      internalID: -99931426097996686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_11
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 6780
+        width: 631
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b53e1bc42bc65c00800000000000000
+      internalID: 889121335339267508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_12
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 6780
+        width: 632
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc8381d84c787dc0800000000000000
+      internalID: -3641023646534497096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_13
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 6780
+        width: 633
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7940e1cf68d573970800000000000000
+      internalID: 8734552836645192855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_14
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 6780
+        width: 631
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6a7239907a0ae00800000000000000
+      internalID: 1054025972370089695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_15
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 6802
+        width: 635
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4121df3309acce000800000000000000
+      internalID: 66650815200039444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_16
+      rect:
+        serializedVersion: 2
+        x: 3674
+        y: 6802
+        width: 636
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ed2f537364f6230800000000000000
+      internalID: 3634200627253534236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_17
+      rect:
+        serializedVersion: 2
+        x: 4397
+        y: 6802
+        width: 636
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53a5bc78f4663560800000000000000
+      internalID: 7293127664980042590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_18
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 6802
+        width: 635
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd3210909a0bdc10800000000000000
+      internalID: 2079267268970298835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_19
+      rect:
+        serializedVersion: 2
+        x: 5843
+        y: 6802
+        width: 636
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451879df761d803c0800000000000000
+      internalID: -4393031191933517484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_20
+      rect:
+        serializedVersion: 2
+        x: 6566
+        y: 6802
+        width: 635
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e1f74db6494c530800000000000000
+      internalID: 3874384770292981363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_21
+      rect:
+        serializedVersion: 2
+        x: 7289
+        y: 6802
+        width: 635
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d36f286e567a790800000000000000
+      internalID: -7518929012157694624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_22
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 6081
+        width: 636
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1066d0d8da96b590800000000000000
+      internalID: -7658763860289626082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_23
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 6081
+        width: 635
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dd4b62e797d4000800000000000000
+      internalID: 21807155928948047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_24
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 6081
+        width: 636
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cc09a575d3823f0800000000000000
+      internalID: -925422278033748857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_25
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 6081
+        width: 636
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe4063b9a6dbd440800000000000000
+      internalID: 4961795438825983742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_26
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 6081
+        width: 635
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb332bd15d0414a50800000000000000
+      internalID: 6503550620970136510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_27
+      rect:
+        serializedVersion: 2
+        x: 3674
+        y: 6081
+        width: 636
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546130db06d2e8b00800000000000000
+      internalID: 832652874621326917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_28
+      rect:
+        serializedVersion: 2
+        x: 4397
+        y: 6081
+        width: 636
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6386178d27b180440800000000000000
+      internalID: 4902198374464317494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_29
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 6081
+        width: 635
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d764bd667979ff720800000000000000
+      internalID: 2882188963061909117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_30
+      rect:
+        serializedVersion: 2
+        x: 5848
+        y: 6051
+        width: 599
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ef4eaa85e74cd90800000000000000
+      internalID: -7078393795030221261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_31
+      rect:
+        serializedVersion: 2
+        x: 6571
+        y: 6051
+        width: 598
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae025c44e56650a0800000000000000
+      internalID: -6893210148436570460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_32
+      rect:
+        serializedVersion: 2
+        x: 7294
+        y: 6051
+        width: 598
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5b94fd445f86960800000000000000
+      internalID: 7595590447713072568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 5332
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8a7e544d7ceacf0800000000000000
+      internalID: -239034015684253449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_34
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 5332
+        width: 598
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489cd963534929650800000000000000
+      internalID: 6238211390132046212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_35
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 5332
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f3c8946f3fa9b70800000000000000
+      internalID: 8906699452200009537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_36
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 5332
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07afea9037139250800000000000000
+      internalID: 5950125030211823373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_37
+      rect:
+        serializedVersion: 2
+        x: 2956
+        y: 5332
+        width: 598
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71967f8873df17c90800000000000000
+      internalID: -7173674316461545193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_38
+      rect:
+        serializedVersion: 2
+        x: 3679
+        y: 5332
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff8a4f66d809d640800000000000000
+      internalID: 5105121369684348922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_39
+      rect:
+        serializedVersion: 2
+        x: 4402
+        y: 5332
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9872224c4587050800000000000000
+      internalID: 5798477721602853338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_40
+      rect:
+        serializedVersion: 2
+        x: 5125
+        y: 5332
+        width: 598
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6371cf8c9aea27ac0800000000000000
+      internalID: -3858829886458423498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_41
+      rect:
+        serializedVersion: 2
+        x: 5848
+        y: 5332
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332b35e36f4577dc0800000000000000
+      internalID: -3641348357121396173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_42
+      rect:
+        serializedVersion: 2
+        x: 6571
+        y: 5332
+        width: 598
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51c64e07d7412f10800000000000000
+      internalID: 2243153078390276443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_43
+      rect:
+        serializedVersion: 2
+        x: 7294
+        y: 5332
+        width: 598
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54522bdf94c714c20800000000000000
+      internalID: 3188966668385789253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 4612
+        width: 599
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eecfc590525ab080800000000000000
+      internalID: -9170927185122308376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_45
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 4612
+        width: 715
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6843cf9683487d030800000000000000
+      internalID: 3519427011644503174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_46
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 4612
+        width: 716
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f49a63382f19d9d0800000000000000
+      internalID: -2749131840011201288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_47
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 4612
+        width: 714
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2a6c1b96fabce30800000000000000
+      internalID: 4524903119112807074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_48
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 4612
+        width: 715
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac89617235ec30060800000000000000
+      internalID: 6918600309104613578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_49
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 4612
+        width: 716
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7078095fceb7e6900800000000000000
+      internalID: 679616851441911559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_50
+      rect:
+        serializedVersion: 2
+        x: 4348
+        y: 4612
+        width: 714
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3451c9d3c99e75a0800000000000000
+      internalID: -6521606143934901185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_51
+      rect:
+        serializedVersion: 2
+        x: 5070
+        y: 4612
+        width: 715
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5dc2d8b97ff6bd0800000000000000
+      internalID: -2634615009527933516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_52
+      rect:
+        serializedVersion: 2
+        x: 5793
+        y: 4612
+        width: 715
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f965732e838974e0800000000000000
+      internalID: -1983409514376500744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_53
+      rect:
+        serializedVersion: 2
+        x: 6516
+        y: 4612
+        width: 715
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc82259f01f27ac0800000000000000
+      internalID: -3858756881474220863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_54
+      rect:
+        serializedVersion: 2
+        x: 7239
+        y: 4612
+        width: 715
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d58677c45ec26c60800000000000000
+      internalID: 7810031567332869591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_55
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3891
+        width: 714
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5a653ffc8bb5050800000000000000
+      internalID: 5790424949195187619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_56
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 3891
+        width: 715
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28556d46268021530800000000000000
+      internalID: 3824128252282557826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_57
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 3891
+        width: 716
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942dd10836cebdcf0800000000000000
+      internalID: -226327444156722615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_58
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 3891
+        width: 714
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d035d4eff0519b400800000000000000
+      internalID: 340326405278356237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_59
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 3891
+        width: 715
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80a27d31781b4050800000000000000
+      internalID: 5785745020928827532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_60
+      rect:
+        serializedVersion: 2
+        x: 3668
+        y: 3919
+        width: 624
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a8d18881af0eb90800000000000000
+      internalID: -7214491619777738153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_61
+      rect:
+        serializedVersion: 2
+        x: 4392
+        y: 3919
+        width: 622
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64074da625272110800000000000000
+      internalID: 1235997470782588014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_62
+      rect:
+        serializedVersion: 2
+        x: 5114
+        y: 3919
+        width: 623
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc9ef22695971960800000000000000
+      internalID: 7572685770511523024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_63
+      rect:
+        serializedVersion: 2
+        x: 5837
+        y: 3919
+        width: 624
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db54b31431548200800000000000000
+      internalID: 181359169112398803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_64
+      rect:
+        serializedVersion: 2
+        x: 6560
+        y: 3919
+        width: 623
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cef9247b28a6af0800000000000000
+      internalID: -402365493087835103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_65
+      rect:
+        serializedVersion: 2
+        x: 7283
+        y: 3919
+        width: 623
+        height: 578
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc2c4f4009a17f10800000000000000
+      internalID: 2265777906339556534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_66
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 3200
+        width: 622
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f344f57cd363840800000000000000
+      internalID: 5203414345979281225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_67
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 3200
+        width: 623
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eed0b4253a782af0800000000000000
+      internalID: -420952196491714847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_68
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 3200
+        width: 624
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059d2a88640344c20800000000000000
+      internalID: 3189727515583371600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_69
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 3200
+        width: 622
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2917732981e42f740800000000000000
+      internalID: 5184291988496150930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_70
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 3200
+        width: 623
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e621947e036169fd0800000000000000
+      internalID: -2335654957450456466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_71
+      rect:
+        serializedVersion: 2
+        x: 3668
+        y: 3200
+        width: 624
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc513aa212d432c0800000000000000
+      internalID: -4452703153955971907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_72
+      rect:
+        serializedVersion: 2
+        x: 4392
+        y: 3200
+        width: 622
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2000b169a7a020f80800000000000000
+      internalID: -8141933654711795710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_73
+      rect:
+        serializedVersion: 2
+        x: 5114
+        y: 3200
+        width: 623
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72bf76c7ed1e3ed0800000000000000
+      internalID: -2432473867428580738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_74
+      rect:
+        serializedVersion: 2
+        x: 5837
+        y: 3200
+        width: 624
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33293735d0abf400800000000000000
+      internalID: 359057432921056061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_75
+      rect:
+        serializedVersion: 2
+        x: 6577
+        y: 3157
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca042969e486c890800000000000000
+      internalID: -7438111596529579320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_76
+      rect:
+        serializedVersion: 2
+        x: 7300
+        y: 3157
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2855cf6f95e14e40800000000000000
+      internalID: 5639040681382336557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_77
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2437
+        width: 597
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2286f0a8d964a7060800000000000000
+      internalID: 6951946617239857186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_78
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 2437
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9915be4bc4d9680800000000000000
+      internalID: -8746750561357817370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_79
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 2437
+        width: 597
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e98e50ba3bdfbd00800000000000000
+      internalID: 990751488158370281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_80
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 2437
+        width: 597
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b369d5f525292dd30800000000000000
+      internalID: 4454783863907784251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_81
+      rect:
+        serializedVersion: 2
+        x: 2962
+        y: 2437
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e1d14b1352aacb0800000000000000
+      internalID: -4852024753132855783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_82
+      rect:
+        serializedVersion: 2
+        x: 3685
+        y: 2437
+        width: 597
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99490714e0ff81d0800000000000000
+      internalID: -3346191135683294822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_83
+      rect:
+        serializedVersion: 2
+        x: 4408
+        y: 2437
+        width: 597
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1ef73790ca40c0800000000000000
+      internalID: -4590645114438804989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_84
+      rect:
+        serializedVersion: 2
+        x: 5131
+        y: 2437
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1720872fec9d290800000000000000
+      internalID: -7865027733435026989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_85
+      rect:
+        serializedVersion: 2
+        x: 5854
+        y: 2437
+        width: 597
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabde0acdfcc0fe60800000000000000
+      internalID: 7994114728971393964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_86
+      rect:
+        serializedVersion: 2
+        x: 6577
+        y: 2437
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d505d8c9ebe6360800000000000000
+      internalID: 7164873636788067605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_87
+      rect:
+        serializedVersion: 2
+        x: 7300
+        y: 2437
+        width: 596
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f000d054268952b0800000000000000
+      internalID: -5595293571498376970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_88
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1716
+        width: 597
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0322b95d5fd6f4b70800000000000000
+      internalID: 8885441492443406896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_89
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1716
+        width: 596
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce5d9030584b4450800000000000000
+      internalID: 6074028031689449159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_90
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1711
+        width: 576
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3e1f8fdcc66d140800000000000000
+      internalID: 4744098889382093728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_91
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 1711
+        width: 574
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52117e13280522d0800000000000000
+      internalID: -3304225804678786470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_92
+      rect:
+        serializedVersion: 2
+        x: 2981
+        y: 1711
+        width: 575
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b81dc5f6b9705670800000000000000
+      internalID: 8525447921327216821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_93
+      rect:
+        serializedVersion: 2
+        x: 3704
+        y: 1711
+        width: 576
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb9c4c7063494d10800000000000000
+      internalID: 2110291982081104834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_94
+      rect:
+        serializedVersion: 2
+        x: 4428
+        y: 1711
+        width: 574
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9cb19dc48995520800000000000000
+      internalID: 2691349708157995486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_95
+      rect:
+        serializedVersion: 2
+        x: 5150
+        y: 1711
+        width: 575
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fb4c7751e851e60800000000000000
+      internalID: 7932402541537836863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_96
+      rect:
+        serializedVersion: 2
+        x: 5873
+        y: 1711
+        width: 575
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c0ebd89129f0dc0800000000000000
+      internalID: -3670554532833784780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_97
+      rect:
+        serializedVersion: 2
+        x: 6596
+        y: 1711
+        width: 575
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5eb9b9bd7d9bb830800000000000000
+      internalID: 4088034250081287774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_98
+      rect:
+        serializedVersion: 2
+        x: 7319
+        y: 1711
+        width: 575
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27638aed2c5c4520800000000000000
+      internalID: 2687624429911107375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_99
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 992
+        width: 574
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b4b29f987349550800000000000000
+      internalID: 6166614855507463030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_100
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 992
+        width: 575
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a0c83a5dd2aff20800000000000000
+      internalID: 3457126059555424798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_101
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 992
+        width: 576
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c890cb068b164d4c0800000000000000
+      internalID: -4263675502688204404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_102
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 992
+        width: 574
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abcb3b64eba576d0800000000000000
+      internalID: -2993297379777852512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_103
+      rect:
+        serializedVersion: 2
+        x: 2981
+        y: 992
+        width: 575
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82811932fb04ed4c0800000000000000
+      internalID: -4260897007766267864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: masks_anim_first_104
+      rect:
+        serializedVersion: 2
+        x: 3704
+        y: 992
+        width: 576
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523a6d95bc650ec80800000000000000
+      internalID: -8295535082230865115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      masks_anim_first_0: -5064177876800502819
+      masks_anim_first_1: 8543181132134162093
+      masks_anim_first_10: -99931426097996686
+      masks_anim_first_100: 3457126059555424798
+      masks_anim_first_101: -4263675502688204404
+      masks_anim_first_102: -2993297379777852512
+      masks_anim_first_103: -4260897007766267864
+      masks_anim_first_104: -8295535082230865115
+      masks_anim_first_11: 889121335339267508
+      masks_anim_first_12: -3641023646534497096
+      masks_anim_first_13: 8734552836645192855
+      masks_anim_first_14: 1054025972370089695
+      masks_anim_first_15: 66650815200039444
+      masks_anim_first_16: 3634200627253534236
+      masks_anim_first_17: 7293127664980042590
+      masks_anim_first_18: 2079267268970298835
+      masks_anim_first_19: -4393031191933517484
+      masks_anim_first_2: -2872212368715516233
+      masks_anim_first_20: 3874384770292981363
+      masks_anim_first_21: -7518929012157694624
+      masks_anim_first_22: -7658763860289626082
+      masks_anim_first_23: 21807155928948047
+      masks_anim_first_24: -925422278033748857
+      masks_anim_first_25: 4961795438825983742
+      masks_anim_first_26: 6503550620970136510
+      masks_anim_first_27: 832652874621326917
+      masks_anim_first_28: 4902198374464317494
+      masks_anim_first_29: 2882188963061909117
+      masks_anim_first_3: 1413503211817312129
+      masks_anim_first_30: -7078393795030221261
+      masks_anim_first_31: -6893210148436570460
+      masks_anim_first_32: 7595590447713072568
+      masks_anim_first_33: -239034015684253449
+      masks_anim_first_34: 6238211390132046212
+      masks_anim_first_35: 8906699452200009537
+      masks_anim_first_36: 5950125030211823373
+      masks_anim_first_37: -7173674316461545193
+      masks_anim_first_38: 5105121369684348922
+      masks_anim_first_39: 5798477721602853338
+      masks_anim_first_4: -6077682919609667856
+      masks_anim_first_40: -3858829886458423498
+      masks_anim_first_41: -3641348357121396173
+      masks_anim_first_42: 2243153078390276443
+      masks_anim_first_43: 3188966668385789253
+      masks_anim_first_44: -9170927185122308376
+      masks_anim_first_45: 3519427011644503174
+      masks_anim_first_46: -2749131840011201288
+      masks_anim_first_47: 4524903119112807074
+      masks_anim_first_48: 6918600309104613578
+      masks_anim_first_49: 679616851441911559
+      masks_anim_first_5: -7052493250881480101
+      masks_anim_first_50: -6521606143934901185
+      masks_anim_first_51: -2634615009527933516
+      masks_anim_first_52: -1983409514376500744
+      masks_anim_first_53: -3858756881474220863
+      masks_anim_first_54: 7810031567332869591
+      masks_anim_first_55: 5790424949195187619
+      masks_anim_first_56: 3824128252282557826
+      masks_anim_first_57: -226327444156722615
+      masks_anim_first_58: 340326405278356237
+      masks_anim_first_59: 5785745020928827532
+      masks_anim_first_6: -5612173980114783110
+      masks_anim_first_60: -7214491619777738153
+      masks_anim_first_61: 1235997470782588014
+      masks_anim_first_62: 7572685770511523024
+      masks_anim_first_63: 181359169112398803
+      masks_anim_first_64: -402365493087835103
+      masks_anim_first_65: 2265777906339556534
+      masks_anim_first_66: 5203414345979281225
+      masks_anim_first_67: -420952196491714847
+      masks_anim_first_68: 3189727515583371600
+      masks_anim_first_69: 5184291988496150930
+      masks_anim_first_7: 1503984043074804398
+      masks_anim_first_70: -2335654957450456466
+      masks_anim_first_71: -4452703153955971907
+      masks_anim_first_72: -8141933654711795710
+      masks_anim_first_73: -2432473867428580738
+      masks_anim_first_74: 359057432921056061
+      masks_anim_first_75: -7438111596529579320
+      masks_anim_first_76: 5639040681382336557
+      masks_anim_first_77: 6951946617239857186
+      masks_anim_first_78: -8746750561357817370
+      masks_anim_first_79: 990751488158370281
+      masks_anim_first_8: 2119203262347451268
+      masks_anim_first_80: 4454783863907784251
+      masks_anim_first_81: -4852024753132855783
+      masks_anim_first_82: -3346191135683294822
+      masks_anim_first_83: -4590645114438804989
+      masks_anim_first_84: -7865027733435026989
+      masks_anim_first_85: 7994114728971393964
+      masks_anim_first_86: 7164873636788067605
+      masks_anim_first_87: -5595293571498376970
+      masks_anim_first_88: 8885441492443406896
+      masks_anim_first_89: 6074028031689449159
+      masks_anim_first_9: 5003132940189822257
+      masks_anim_first_90: 4744098889382093728
+      masks_anim_first_91: -3304225804678786470
+      masks_anim_first_92: 8525447921327216821
+      masks_anim_first_93: 2110291982081104834
+      masks_anim_first_94: 2691349708157995486
+      masks_anim_first_95: 7932402541537836863
+      masks_anim_first_96: -3670554532833784780
+      masks_anim_first_97: 4088034250081287774
+      masks_anim_first_98: 2687624429911107375
+      masks_anim_first_99: 6166614855507463030
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

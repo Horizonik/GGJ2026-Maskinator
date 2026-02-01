@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: b5b4411d19096e04d8c09983533cdaff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3816480800950937695
+    second: penny_idle_0
+  - first:
+      213: 5165833359474163725
+    second: penny_idle_1
+  - first:
+      213: 5115557637688655461
+    second: penny_idle_2
+  - first:
+      213: -5557151070845840687
+    second: penny_idle_3
+  - first:
+      213: -3620502756461477763
+    second: penny_idle_4
+  - first:
+      213: 2473625304259960255
+    second: penny_idle_5
+  - first:
+      213: 3219784763601825649
+    second: penny_idle_6
+  - first:
+      213: 3119610896047838555
+    second: penny_idle_7
+  - first:
+      213: -8879456458109063224
+    second: penny_idle_8
+  - first:
+      213: -8104649744437825706
+    second: penny_idle_9
+  - first:
+      213: 6337926021861063414
+    second: penny_idle_10
+  - first:
+      213: 3841214948297997759
+    second: penny_idle_11
+  - first:
+      213: 802510796073396280
+    second: penny_idle_12
+  - first:
+      213: -4721842599697084104
+    second: penny_idle_13
+  - first:
+      213: 4293479378307788132
+    second: penny_idle_14
+  - first:
+      213: -5072897958218013539
+    second: penny_idle_15
+  - first:
+      213: -8454598172795163153
+    second: penny_idle_16
+  - first:
+      213: -3273395977386331833
+    second: penny_idle_17
+  - first:
+      213: 3748096206568588667
+    second: penny_idle_18
+  - first:
+      213: 4900496274555360699
+    second: penny_idle_19
+  - first:
+      213: 7694993052836750386
+    second: penny_idle_20
+  - first:
+      213: -6895057350544731729
+    second: penny_idle_21
+  - first:
+      213: 7818597068638984791
+    second: penny_idle_22
+  - first:
+      213: 1946240951909285332
+    second: penny_idle_23
+  - first:
+      213: -2498495658326946327
+    second: penny_idle_24
+  - first:
+      213: 6295534127012893780
+    second: penny_idle_25
+  - first:
+      213: -3039617891414482572
+    second: penny_idle_26
+  - first:
+      213: 2807891772781259562
+    second: penny_idle_27
+  - first:
+      213: 5519977917281104180
+    second: penny_idle_28
+  - first:
+      213: 3308487630705936335
+    second: penny_idle_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penny_idle_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5867c0611dd6f430800000000000000
+      internalID: 3816480800950937695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_1
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d000258121ab0b740800000000000000
+      internalID: 5165833359474163725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_2
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ef77e619c1ef640800000000000000
+      internalID: 5115557637688655461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_3
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d25d0b4b8801e2b0800000000000000
+      internalID: -5557151070845840687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d708accdce361cdc0800000000000000
+      internalID: -3620502756461477763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd15dfbb15145220800000000000000
+      internalID: 2473625304259960255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fa3bfee29feac20800000000000000
+      internalID: 3219784763601825649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b559e50e4951b4b20800000000000000
+      internalID: 3119610896047838555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_8
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf6cdf8565d5c480800000000000000
+      internalID: -8879456458109063224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_9
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fa2d96fff768f80800000000000000
+      internalID: -8104649744437825706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_10
+      rect:
+        serializedVersion: 2
+        x: 2787
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fabbb91326d4f750800000000000000
+      internalID: 6337926021861063414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_11
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdf833d4acbe4530800000000000000
+      internalID: 3841214948297997759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_12
+      rect:
+        serializedVersion: 2
+        x: 3343
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838ee503157132b00800000000000000
+      internalID: 802510796073396280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_13
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 1611
+        width: 274
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8319fb74c25a87eb0800000000000000
+      internalID: -4721842599697084104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_14
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d208a2fb0859b30800000000000000
+      internalID: 4293479378307788132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_15
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d946c923f227999b0800000000000000
+      internalID: -5072897958218013539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_16
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feda0e791cb3baa80800000000000000
+      internalID: -8454598172795163153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_17
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741f1b6a3bf8292d0800000000000000
+      internalID: -3273395977386331833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_18
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75828044a9e30430800000000000000
+      internalID: 3748096206568588667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb55ff3d56f020440800000000000000
+      internalID: 4900496274555360699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234ee67696b1aca60800000000000000
+      internalID: 7694993052836750386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1d5da0fd5df40a0800000000000000
+      internalID: -6895057350544731729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_22
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a1326fb9c318c60800000000000000
+      internalID: 7818597068638984791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_23
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddfed985df620b10800000000000000
+      internalID: 1946240951909285332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_24
+      rect:
+        serializedVersion: 2
+        x: 2787
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed0194bf6f835dd0800000000000000
+      internalID: -2498495658326946327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_25
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454d3ffeeea3e5750800000000000000
+      internalID: 6295534127012893780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_26
+      rect:
+        serializedVersion: 2
+        x: 3343
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4716151e1ab11d5d0800000000000000
+      internalID: -3039617891414482572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_27
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 1175
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b6e54c0b2a7f620800000000000000
+      internalID: 2807891772781259562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 739
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4317a8f6ba6ea9c40800000000000000
+      internalID: 5519977917281104180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_idle_29
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 739
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7400498fb1aed20800000000000000
+      internalID: 3308487630705936335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0577e0f6be09f7745a42851c6461d735
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      penny_idle_0: 3816480800950937695
+      penny_idle_1: 5165833359474163725
+      penny_idle_10: 6337926021861063414
+      penny_idle_11: 3841214948297997759
+      penny_idle_12: 802510796073396280
+      penny_idle_13: -4721842599697084104
+      penny_idle_14: 4293479378307788132
+      penny_idle_15: -5072897958218013539
+      penny_idle_16: -8454598172795163153
+      penny_idle_17: -3273395977386331833
+      penny_idle_18: 3748096206568588667
+      penny_idle_19: 4900496274555360699
+      penny_idle_2: 5115557637688655461
+      penny_idle_20: 7694993052836750386
+      penny_idle_21: -6895057350544731729
+      penny_idle_22: 7818597068638984791
+      penny_idle_23: 1946240951909285332
+      penny_idle_24: -2498495658326946327
+      penny_idle_25: 6295534127012893780
+      penny_idle_26: -3039617891414482572
+      penny_idle_27: 2807891772781259562
+      penny_idle_28: 5519977917281104180
+      penny_idle_29: 3308487630705936335
+      penny_idle_3: -5557151070845840687
+      penny_idle_4: -3620502756461477763
+      penny_idle_5: 2473625304259960255
+      penny_idle_6: 3219784763601825649
+      penny_idle_7: 3119610896047838555
+      penny_idle_8: -8879456458109063224
+      penny_idle_9: -8104649744437825706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

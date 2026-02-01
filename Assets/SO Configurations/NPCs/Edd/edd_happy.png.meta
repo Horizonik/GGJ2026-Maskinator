@@ -1,0 +1,914 @@
+fileFormatVersion: 2
+guid: 819c61272698cd94b8dae6547e6817b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8592176125881519525
+    second: edd_happy_0
+  - first:
+      213: -6689728732154458132
+    second: edd_happy_1
+  - first:
+      213: -5125697885163104987
+    second: edd_happy_2
+  - first:
+      213: 977576600183114155
+    second: edd_happy_3
+  - first:
+      213: 4342286579060324540
+    second: edd_happy_4
+  - first:
+      213: 7831293712803785773
+    second: edd_happy_5
+  - first:
+      213: 972745631373356989
+    second: edd_happy_6
+  - first:
+      213: -1862084290369045990
+    second: edd_happy_7
+  - first:
+      213: -6444468605165504742
+    second: edd_happy_8
+  - first:
+      213: -1821797071673769887
+    second: edd_happy_9
+  - first:
+      213: 224867851457326213
+    second: edd_happy_10
+  - first:
+      213: 7945076889804073194
+    second: edd_happy_11
+  - first:
+      213: -5380283911631364349
+    second: edd_happy_12
+  - first:
+      213: -4104867557433954514
+    second: edd_happy_13
+  - first:
+      213: 6902763040736632618
+    second: edd_happy_14
+  - first:
+      213: -983033746569950289
+    second: edd_happy_15
+  - first:
+      213: 3267188656718437392
+    second: edd_happy_16
+  - first:
+      213: 5504839686827919117
+    second: edd_happy_17
+  - first:
+      213: -7546243681827724352
+    second: edd_happy_18
+  - first:
+      213: -9156952452462230573
+    second: edd_happy_19
+  - first:
+      213: 1172655316207377180
+    second: edd_happy_20
+  - first:
+      213: 555602096201498404
+    second: edd_happy_21
+  - first:
+      213: 3885092417175255544
+    second: edd_happy_22
+  - first:
+      213: -4917085504250080222
+    second: edd_happy_23
+  - first:
+      213: 4640022210278357083
+    second: edd_happy_24
+  - first:
+      213: -8067660648949825284
+    second: edd_happy_25
+  - first:
+      213: -4413387301506209535
+    second: edd_happy_26
+  - first:
+      213: 3895258858186160384
+    second: edd_happy_27
+  - first:
+      213: 3117209613622482203
+    second: edd_happy_28
+  - first:
+      213: -246819540052061878
+    second: edd_happy_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: edd_happy_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad82c6c9aa8d3770800000000000000
+      internalID: 8592176125881519525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_1
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef853c692f4923a0800000000000000
+      internalID: -6689728732154458132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_2
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525d1e83eecddd8b0800000000000000
+      internalID: -5125697885163104987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_3
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba906aa0dbc019d00800000000000000
+      internalID: 977576600183114155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb836d123a6e24c30800000000000000
+      internalID: 4342286579060324540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_5
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c6b6bc3285eac60800000000000000
+      internalID: 7831293712803785773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_6
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf62d67ff2ef7d00800000000000000
+      internalID: 972745631373356989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_7
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1600
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ab7b2243c8826e0800000000000000
+      internalID: -1862084290369045990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17f3f6a2f5a096a0800000000000000
+      internalID: -6444468605165504742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_9
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160c902373da7b6e0800000000000000
+      internalID: -1821797071673769887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_10
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ce4879e14ee1300800000000000000
+      internalID: 224867851457326213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_11
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8efe12655924e60800000000000000
+      internalID: 7945076889804073194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_12
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f9670d9446555b0800000000000000
+      internalID: -5380283911631364349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_13
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2faf1d74b49807c0800000000000000
+      internalID: -4104867557433954514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_14
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f5dc3c96a8bcf50800000000000000
+      internalID: 6902763040736632618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_15
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1152
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab0a7d04009b52f0800000000000000
+      internalID: -983033746569950289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c53e1e5c2675d20800000000000000
+      internalID: 3267188656718437392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_17
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07c9de778e156c40800000000000000
+      internalID: 5504839686827919117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c36f146a5b564790800000000000000
+      internalID: -7546243681827724352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_19
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3c8d59248fbe080800000000000000
+      internalID: -9156952452462230573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_20
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b938e0ccb164010800000000000000
+      internalID: 1172655316207377180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_21
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f7d8ca925e5b700800000000000000
+      internalID: 555602096201498404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_22
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f97b4528fe9ae530800000000000000
+      internalID: 3885092417175255544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_23
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 704
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22493f429c003cbb0800000000000000
+      internalID: -4917085504250080222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 256
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b587099cd9ba46040800000000000000
+      internalID: 4640022210278357083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_25
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 256
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0c2f25269e90090800000000000000
+      internalID: -8067660648949825284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_26
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 256
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109a085e1af70c2c0800000000000000
+      internalID: -4413387301506209535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_27
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 256
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00931662b4dbe0630800000000000000
+      internalID: 3895258858186160384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_28
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 256
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15966eb0ad824b20800000000000000
+      internalID: 3117209613622482203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: edd_happy_29
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 256
+        width: 221
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41529f9fee139cf0800000000000000
+      internalID: -246819540052061878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d1661a5d67bd7ef4193536c680eb7b87
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      edd_happy_0: 8592176125881519525
+      edd_happy_1: -6689728732154458132
+      edd_happy_10: 224867851457326213
+      edd_happy_11: 7945076889804073194
+      edd_happy_12: -5380283911631364349
+      edd_happy_13: -4104867557433954514
+      edd_happy_14: 6902763040736632618
+      edd_happy_15: -983033746569950289
+      edd_happy_16: 3267188656718437392
+      edd_happy_17: 5504839686827919117
+      edd_happy_18: -7546243681827724352
+      edd_happy_19: -9156952452462230573
+      edd_happy_2: -5125697885163104987
+      edd_happy_20: 1172655316207377180
+      edd_happy_21: 555602096201498404
+      edd_happy_22: 3885092417175255544
+      edd_happy_23: -4917085504250080222
+      edd_happy_24: 4640022210278357083
+      edd_happy_25: -8067660648949825284
+      edd_happy_26: -4413387301506209535
+      edd_happy_27: 3895258858186160384
+      edd_happy_28: 3117209613622482203
+      edd_happy_29: -246819540052061878
+      edd_happy_3: 977576600183114155
+      edd_happy_4: 4342286579060324540
+      edd_happy_5: 7831293712803785773
+      edd_happy_6: 972745631373356989
+      edd_happy_7: -1862084290369045990
+      edd_happy_8: -6444468605165504742
+      edd_happy_9: -1821797071673769887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

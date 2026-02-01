@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 40bffed5f6a886a4993885dfdb338f31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6868239945018519517
+    second: sven_happy_0
+  - first:
+      213: 1755787316659511337
+    second: sven_happy_1
+  - first:
+      213: -6682953583147022497
+    second: sven_happy_2
+  - first:
+      213: -9032846620857012929
+    second: sven_happy_3
+  - first:
+      213: -7752359388344320550
+    second: sven_happy_4
+  - first:
+      213: 6502051250206933133
+    second: sven_happy_5
+  - first:
+      213: 3337464712024914817
+    second: sven_happy_6
+  - first:
+      213: -4616745137981611597
+    second: sven_happy_7
+  - first:
+      213: -6257640801001417477
+    second: sven_happy_8
+  - first:
+      213: 2188224173118700928
+    second: sven_happy_9
+  - first:
+      213: -1608255681432859501
+    second: sven_happy_10
+  - first:
+      213: 5660722082931042183
+    second: sven_happy_11
+  - first:
+      213: -1920408977801340858
+    second: sven_happy_12
+  - first:
+      213: -4492903862963383580
+    second: sven_happy_13
+  - first:
+      213: -2461651736281468160
+    second: sven_happy_14
+  - first:
+      213: 6806332122629852016
+    second: sven_happy_15
+  - first:
+      213: 1038157876379034624
+    second: sven_happy_16
+  - first:
+      213: -2002489890957629348
+    second: sven_happy_17
+  - first:
+      213: 5134608303649086925
+    second: sven_happy_18
+  - first:
+      213: -8222636263476348176
+    second: sven_happy_19
+  - first:
+      213: -4419951339115243466
+    second: sven_happy_20
+  - first:
+      213: -4850274871672301892
+    second: sven_happy_21
+  - first:
+      213: 4518309336545859139
+    second: sven_happy_22
+  - first:
+      213: -3201875672063004497
+    second: sven_happy_23
+  - first:
+      213: -8231789626743788764
+    second: sven_happy_24
+  - first:
+      213: 8896833584497682125
+    second: sven_happy_25
+  - first:
+      213: 8634793272165736004
+    second: sven_happy_26
+  - first:
+      213: -8411476906171061133
+    second: sven_happy_27
+  - first:
+      213: 210929387393789014
+    second: sven_happy_28
+  - first:
+      213: 9100299970007112735
+    second: sven_happy_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sven_happy_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1533
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320d505d82c1fa0a0800000000000000
+      internalID: -6868239945018519517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1533
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92060ae034fcd5810800000000000000
+      internalID: 1755787316659511337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_2
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1533
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57091abf116143a0800000000000000
+      internalID: -6682953583147022497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_3
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1533
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dea3d3bd1e4a280800000000000000
+      internalID: -9032846620857012929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_4
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1533
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add7296c5361a6490800000000000000
+      internalID: -7752359388344320550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_5
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1533
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8008f7a92deb3a50800000000000000
+      internalID: 6502051250206933133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_6
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1533
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b75a2197e015e20800000000000000
+      internalID: 3337464712024914817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_7
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 1533
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b12810f1c60eefb0800000000000000
+      internalID: -4616745137981611597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_8
+      rect:
+        serializedVersion: 2
+        x: 2991
+        y: 1533
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4d15c88d46829a0800000000000000
+      internalID: -6257640801001417477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_9
+      rect:
+        serializedVersion: 2
+        x: 3365
+        y: 1533
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08db9afaa422e5e10800000000000000
+      internalID: 2188224173118700928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_10
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1019
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cc0388af35ea9e0800000000000000
+      internalID: -1608255681432859501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_11
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1019
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787605d1ebcee8e40800000000000000
+      internalID: 5660722082931042183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_12
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1019
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6481eae95365955e0800000000000000
+      internalID: -1920408977801340858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_13
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1019
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e25616bdbff5a1c0800000000000000
+      internalID: -4492903862963383580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_14
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1019
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003383ac9c476ddd0800000000000000
+      internalID: -2461651736281468160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_15
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1019
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bcea80103f47e50800000000000000
+      internalID: 6806332122629852016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_16
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1019
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004a8529617486e00800000000000000
+      internalID: 1038157876379034624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_17
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 1019
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58e827cd0ab534e0800000000000000
+      internalID: -2002489890957629348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_18
+      rect:
+        serializedVersion: 2
+        x: 2991
+        y: 1019
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd56cf3c0bc14740800000000000000
+      internalID: 5134608303649086925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_19
+      rect:
+        serializedVersion: 2
+        x: 3365
+        y: 1019
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa3f3e32e353ed80800000000000000
+      internalID: -8222636263476348176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_20
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 505
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638168bccad29a2c0800000000000000
+      internalID: -4419951339115243466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_21
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 505
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb618fab3bc50bcb0800000000000000
+      internalID: -4850274871672301892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_22
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 505
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346952e076244be30800000000000000
+      internalID: 4518309336545859139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_23
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 505
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa038bf5a07a093d0800000000000000
+      internalID: -3201875672063004497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_24
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 505
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42be038c2fec2cd80800000000000000
+      internalID: -8231789626743788764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_25
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 505
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6efb5f107e77b70800000000000000
+      internalID: 8896833584497682125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_26
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 505
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e1f506bb2f4d770800000000000000
+      internalID: 8634793272165736004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_27
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 505
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ca54bd15e644b80800000000000000
+      internalID: -8411476906171061133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_28
+      rect:
+        serializedVersion: 2
+        x: 2991
+        y: 505
+        width: 368
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c2c48092f5de200800000000000000
+      internalID: 210929387393789014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sven_happy_29
+      rect:
+        serializedVersion: 2
+        x: 3365
+        y: 505
+        width: 366
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c95c57b92ca4e70800000000000000
+      internalID: 9100299970007112735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 71b7d6098fffb65438f08c8898225ca4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      sven_happy_0: -6868239945018519517
+      sven_happy_1: 1755787316659511337
+      sven_happy_10: -1608255681432859501
+      sven_happy_11: 5660722082931042183
+      sven_happy_12: -1920408977801340858
+      sven_happy_13: -4492903862963383580
+      sven_happy_14: -2461651736281468160
+      sven_happy_15: 6806332122629852016
+      sven_happy_16: 1038157876379034624
+      sven_happy_17: -2002489890957629348
+      sven_happy_18: 5134608303649086925
+      sven_happy_19: -8222636263476348176
+      sven_happy_2: -6682953583147022497
+      sven_happy_20: -4419951339115243466
+      sven_happy_21: -4850274871672301892
+      sven_happy_22: 4518309336545859139
+      sven_happy_23: -3201875672063004497
+      sven_happy_24: -8231789626743788764
+      sven_happy_25: 8896833584497682125
+      sven_happy_26: 8634793272165736004
+      sven_happy_27: -8411476906171061133
+      sven_happy_28: 210929387393789014
+      sven_happy_29: 9100299970007112735
+      sven_happy_3: -9032846620857012929
+      sven_happy_4: -7752359388344320550
+      sven_happy_5: 6502051250206933133
+      sven_happy_6: 3337464712024914817
+      sven_happy_7: -4616745137981611597
+      sven_happy_8: -6257640801001417477
+      sven_happy_9: 2188224173118700928
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

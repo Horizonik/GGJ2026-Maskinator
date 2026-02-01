@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: a84b110ff7989c941a6cfc3d47a4518c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9000663331235391865
+    second: PK_angry_0
+  - first:
+      213: -3131747679883008462
+    second: PK_angry_1
+  - first:
+      213: 3836867788525868526
+    second: PK_angry_2
+  - first:
+      213: -7737021231652835640
+    second: PK_angry_3
+  - first:
+      213: -7228670716349930612
+    second: PK_angry_4
+  - first:
+      213: -8533390546390792498
+    second: PK_angry_5
+  - first:
+      213: -7034467205885656595
+    second: PK_angry_6
+  - first:
+      213: -3948489112738523987
+    second: PK_angry_7
+  - first:
+      213: 1299999695295584264
+    second: PK_angry_8
+  - first:
+      213: -8976930781207201891
+    second: PK_angry_9
+  - first:
+      213: 7852227649534134593
+    second: PK_angry_10
+  - first:
+      213: 2218907594285667412
+    second: PK_angry_11
+  - first:
+      213: 7350062580551005635
+    second: PK_angry_12
+  - first:
+      213: 8919954732061559751
+    second: PK_angry_13
+  - first:
+      213: -323194525756277388
+    second: PK_angry_14
+  - first:
+      213: 129512708927728461
+    second: PK_angry_15
+  - first:
+      213: -7311351437123994745
+    second: PK_angry_16
+  - first:
+      213: 6801105515156352849
+    second: PK_angry_17
+  - first:
+      213: -1337903668423951762
+    second: PK_angry_18
+  - first:
+      213: -5496742886707915822
+    second: PK_angry_19
+  - first:
+      213: 8593153272470526156
+    second: PK_angry_20
+  - first:
+      213: 278534852689797766
+    second: PK_angry_21
+  - first:
+      213: -316899279010870180
+    second: PK_angry_22
+  - first:
+      213: -1235952006421814596
+    second: PK_angry_23
+  - first:
+      213: -3881647354567023014
+    second: PK_angry_24
+  - first:
+      213: -1934512716604378819
+    second: PK_angry_25
+  - first:
+      213: 8248467365710817544
+    second: PK_angry_26
+  - first:
+      213: 7270748910547732788
+    second: PK_angry_27
+  - first:
+      213: 5810387365458913344
+    second: PK_angry_28
+  - first:
+      213: 9021469588459662965
+    second: PK_angry_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PK_angry_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1667
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78694d64368371380800000000000000
+      internalID: -9000663331235391865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_1
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1667
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2366b6ee31cc984d0800000000000000
+      internalID: -3131747679883008462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_2
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1667
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee51931dcea4f3530800000000000000
+      internalID: 3836867788525868526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_3
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1667
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce6dabae2490a490800000000000000
+      internalID: -7737021231652835640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_4
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1667
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83a1b9584a9eab90800000000000000
+      internalID: -7228670716349930612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_5
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 1667
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec643b8828e439980800000000000000
+      internalID: -8533390546390792498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_6
+      rect:
+        serializedVersion: 2
+        x: 2763
+        y: 1667
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de10d01b85d806e90800000000000000
+      internalID: -7034467205885656595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_7
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 1667
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da419bb62162439c0800000000000000
+      internalID: -3948489112738523987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1289
+        width: 396
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808953ec5d68a0210800000000000000
+      internalID: 1299999695295584264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_9
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1289
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97ffdc24098b6380800000000000000
+      internalID: -8976930781207201891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_10
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1289
+        width: 396
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1498bf1c177b8fc60800000000000000
+      internalID: 7852227649534134593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_11
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1289
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45450d263b42bce10800000000000000
+      internalID: 2218907594285667412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_12
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 1287
+        width: 396
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c532a689faa00660800000000000000
+      internalID: 7350062580551005635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_13
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 1289
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb0811a19b0acb70800000000000000
+      internalID: 8919954732061559751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_14
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 1289
+        width: 396
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d32fa8a48c38bf0800000000000000
+      internalID: -323194525756277388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_15
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 1289
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b29816f1f1cc100800000000000000
+      internalID: 129512708927728461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_16
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 909
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bbe2aea9cd88a90800000000000000
+      internalID: -7311351437123994745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 909
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f28d6ae61626e50800000000000000
+      internalID: 6801105515156352849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_18
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 909
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6af5ebb3bfce6de0800000000000000
+      internalID: -1337903668423951762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_19
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 909
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d39e10b775a7b3b0800000000000000
+      internalID: -5496742886707915822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_20
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 909
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc857127f53014770800000000000000
+      internalID: 8593153272470526156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_21
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 909
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682242809fd8dd300800000000000000
+      internalID: 278534852689797766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_22
+      rect:
+        serializedVersion: 2
+        x: 2763
+        y: 909
+        width: 395
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ccaf4e8c52a9bf0800000000000000
+      internalID: -316899279010870180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_23
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 909
+        width: 394
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2ebc1d23409dee0800000000000000
+      internalID: -1235952006421814596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 531
+        width: 396
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56a2bffb4e912ac0800000000000000
+      internalID: -3881647354567023014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_25
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 531
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31f1590fea3725e0800000000000000
+      internalID: -1934512716604378819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_26
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 531
+        width: 396
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809689aed51787270800000000000000
+      internalID: 8248467365710817544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_27
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 531
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4398140bc93e6e460800000000000000
+      internalID: 7270748910547732788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_28
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 531
+        width: 396
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048a89d2684a2a050800000000000000
+      internalID: 5810387365458913344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PK_angry_29
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 531
+        width: 394
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ea02cfac2b23d70800000000000000
+      internalID: 9021469588459662965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 33e41fa09607eac4c92117cb5d2aafbf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2048.0,"y":2048.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PK_angry_0: -9000663331235391865
+      PK_angry_1: -3131747679883008462
+      PK_angry_10: 7852227649534134593
+      PK_angry_11: 2218907594285667412
+      PK_angry_12: 7350062580551005635
+      PK_angry_13: 8919954732061559751
+      PK_angry_14: -323194525756277388
+      PK_angry_15: 129512708927728461
+      PK_angry_16: -7311351437123994745
+      PK_angry_17: 6801105515156352849
+      PK_angry_18: -1337903668423951762
+      PK_angry_19: -5496742886707915822
+      PK_angry_2: 3836867788525868526
+      PK_angry_20: 8593153272470526156
+      PK_angry_21: 278534852689797766
+      PK_angry_22: -316899279010870180
+      PK_angry_23: -1235952006421814596
+      PK_angry_24: -3881647354567023014
+      PK_angry_25: -1934512716604378819
+      PK_angry_26: 8248467365710817544
+      PK_angry_27: 7270748910547732788
+      PK_angry_28: 5810387365458913344
+      PK_angry_29: 9021469588459662965
+      PK_angry_3: -7737021231652835640
+      PK_angry_4: -7228670716349930612
+      PK_angry_5: -8533390546390792498
+      PK_angry_6: -7034467205885656595
+      PK_angry_7: -3948489112738523987
+      PK_angry_8: 1299999695295584264
+      PK_angry_9: -8976930781207201891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

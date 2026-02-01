@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: ab2a075e0cf04e849a6b5e1be5c2043f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4791142168737340732
+    second: penny_angry_0
+  - first:
+      213: 76705125042698372
+    second: penny_angry_1
+  - first:
+      213: -4895277154332440985
+    second: penny_angry_2
+  - first:
+      213: 6803881535598343392
+    second: penny_angry_3
+  - first:
+      213: 8974498201980620921
+    second: penny_angry_4
+  - first:
+      213: 626251754035297898
+    second: penny_angry_5
+  - first:
+      213: -1094665596419457167
+    second: penny_angry_6
+  - first:
+      213: -3544740994992784483
+    second: penny_angry_7
+  - first:
+      213: -7711962862479300569
+    second: penny_angry_8
+  - first:
+      213: 8914960663513747081
+    second: penny_angry_9
+  - first:
+      213: 6840746832379019674
+    second: penny_angry_10
+  - first:
+      213: -3602011967317858738
+    second: penny_angry_11
+  - first:
+      213: -2709758507790283027
+    second: penny_angry_12
+  - first:
+      213: -2345404578018598957
+    second: penny_angry_13
+  - first:
+      213: 2456306750696144524
+    second: penny_angry_14
+  - first:
+      213: -4617538897571035383
+    second: penny_angry_15
+  - first:
+      213: 3096197438106163723
+    second: penny_angry_16
+  - first:
+      213: 8839496022172540824
+    second: penny_angry_17
+  - first:
+      213: 1699608063944153658
+    second: penny_angry_18
+  - first:
+      213: 5349126372255871699
+    second: penny_angry_19
+  - first:
+      213: -5838000947596363073
+    second: penny_angry_20
+  - first:
+      213: -8649603702734538540
+    second: penny_angry_21
+  - first:
+      213: 7701736647276658921
+    second: penny_angry_22
+  - first:
+      213: 523803547383767643
+    second: penny_angry_23
+  - first:
+      213: 2355993348912726393
+    second: penny_angry_24
+  - first:
+      213: -825788566195422657
+    second: penny_angry_25
+  - first:
+      213: 2242811624697560299
+    second: penny_angry_26
+  - first:
+      213: 3150626330773048332
+    second: penny_angry_27
+  - first:
+      213: 4202929972356424233
+    second: penny_angry_28
+  - first:
+      213: 3609704656460755375
+    second: penny_angry_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penny_angry_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c224040591728db0800000000000000
+      internalID: -4791142168737340732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4883f92a7e2801100800000000000000
+      internalID: 76705125042698372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_2
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7660eea4d5b701cb0800000000000000
+      internalID: -4895277154332440985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_3
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4bd27453e3c6e50800000000000000
+      internalID: 6803881535598343392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_4
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970df66d092db8c70800000000000000
+      internalID: 8974498201980620921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_5
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e3d3bf6a4e0b800800000000000000
+      internalID: 626251754035297898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_6
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fb3999077fec0f0800000000000000
+      internalID: -1094665596419457167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_7
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bb0bc88dc8ecec0800000000000000
+      internalID: -3544740994992784483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_8
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728aae4e2aa99f490800000000000000
+      internalID: -7711962862479300569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_9
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e415f6d7d48bb70800000000000000
+      internalID: 8914960663513747081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_10
+      rect:
+        serializedVersion: 2
+        x: 2788
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91845e00073fee50800000000000000
+      internalID: 6840746832379019674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_11
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4620533335130ec0800000000000000
+      internalID: -3602011967317858738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_12
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee411c7ef0056ad0800000000000000
+      internalID: -2709758507790283027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_13
+      rect:
+        serializedVersion: 2
+        x: 3622
+        y: 1612
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df50a876f2737fd0800000000000000
+      internalID: -2345404578018598957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_14
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e33a6c9fd861220800000000000000
+      internalID: 2456306750696144524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_15
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907cab166d43befb0800000000000000
+      internalID: -4617538897571035383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_16
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0adac46a27e7fa20800000000000000
+      internalID: 3096197438106163723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_17
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f921b6cc23caa70800000000000000
+      internalID: 8839496022172540824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_18
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ad7cc7788369710800000000000000
+      internalID: 1699608063944153658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_19
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d23cfc381aeb3a40800000000000000
+      internalID: 5349126372255871699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_20
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaff18b1114bfea0800000000000000
+      internalID: -5838000947596363073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_21
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8ba9a824f66f780800000000000000
+      internalID: -8649603702734538540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_22
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e08886dca012ea60800000000000000
+      internalID: 7701736647276658921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_23
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5226e51d8ce44700800000000000000
+      internalID: 523803547383767643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_24
+      rect:
+        serializedVersion: 2
+        x: 2788
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971402fd77b22b020800000000000000
+      internalID: 2355993348912726393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_25
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ab75c9ca53a84f0800000000000000
+      internalID: -825788566195422657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_26
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becf63c2a41102f10800000000000000
+      internalID: 2242811624697560299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_27
+      rect:
+        serializedVersion: 2
+        x: 3622
+        y: 1176
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c48b184f549bb20800000000000000
+      internalID: 3150626330773048332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_28
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 740
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922a522ba8ec35a30800000000000000
+      internalID: 4202929972356424233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penny_angry_29
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 740
+        width: 271
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1ba60924f381230800000000000000
+      internalID: 3609704656460755375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penny_angry_0: -4791142168737340732
+      penny_angry_1: 76705125042698372
+      penny_angry_10: 6840746832379019674
+      penny_angry_11: -3602011967317858738
+      penny_angry_12: -2709758507790283027
+      penny_angry_13: -2345404578018598957
+      penny_angry_14: 2456306750696144524
+      penny_angry_15: -4617538897571035383
+      penny_angry_16: 3096197438106163723
+      penny_angry_17: 8839496022172540824
+      penny_angry_18: 1699608063944153658
+      penny_angry_19: 5349126372255871699
+      penny_angry_2: -4895277154332440985
+      penny_angry_20: -5838000947596363073
+      penny_angry_21: -8649603702734538540
+      penny_angry_22: 7701736647276658921
+      penny_angry_23: 523803547383767643
+      penny_angry_24: 2355993348912726393
+      penny_angry_25: -825788566195422657
+      penny_angry_26: 2242811624697560299
+      penny_angry_27: 3150626330773048332
+      penny_angry_28: 4202929972356424233
+      penny_angry_29: 3609704656460755375
+      penny_angry_3: 6803881535598343392
+      penny_angry_4: 8974498201980620921
+      penny_angry_5: 626251754035297898
+      penny_angry_6: -1094665596419457167
+      penny_angry_7: -3544740994992784483
+      penny_angry_8: -7711962862479300569
+      penny_angry_9: 8914960663513747081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

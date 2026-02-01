@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb19c9cef8044868bd0fe802ee0cd191, type: 3}
+  m_Name: Pikachu
+  m_EditorClassIdentifier: Assembly-CSharp::MaskOrderSO
+  displayName: Pikachu
+  fulfillItems:
+  - {fileID: 11400000, guid: 42f58fee083c75c4fbc7a13a99c97eda, type: 2}
+  - {fileID: 11400000, guid: 3bf3de4c29a3acc488c5b46d21591d86, type: 2}
+  - {fileID: 11400000, guid: 651a8d4d072ebf046b551af7b86ea240, type: 2}
+  breakingItems:
+  - {fileID: 11400000, guid: c4b9b1463ba67d14484e2857d62db503, type: 2}

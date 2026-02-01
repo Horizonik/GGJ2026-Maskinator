@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d2f7e3f192d87d4d898cff7b5df9d7f, type: 3}
+  m_Name: Seven
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDefinition
+  npcName: Sven
+  voiceBlip: {fileID: 8300000, guid: 41ee3dcf785c3ff4e9813b6c24ffc462, type: 3}
+  blipInterval: 0.12
+  pitchMin: 0.825
+  pitchMax: 0.9
+  idleFrames:
+  - {fileID: 6112785152785125796, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 6305939850695279328, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -781874513590186994, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -2146685459658439629, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 5221661516997362288, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -4586005597023167298, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -2357627078002273689, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 7811550156634015754, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 6620500866642419132, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 7576293071426719191, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 1293182253768871293, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -2392350056196802714, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 8706510554681065839, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 6117433959084023686, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -2694908312403321067, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 9079002729658913983, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -2837857056264426947, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -822500125887822462, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 1191478233741935238, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -4301036224727951382, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 2331418089830682271, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -2720590964548463750, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 2903930275225390818, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -5779191984564364770, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 2974919921267422599, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -7883770512919875740, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 4529092014365948927, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -285504871756030622, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: -3601492846709779278, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  - {fileID: 2100202450070888412, guid: 51322e1da2f2eeb47b5f35743cb5d7ee, type: 3}
+  happyTalkFrames:
+  - {fileID: -6868239945018519517, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 1755787316659511337, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -6682953583147022497, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -9032846620857012929, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -7752359388344320550, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 6502051250206933133, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 3337464712024914817, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -4616745137981611597, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -6257640801001417477, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 2188224173118700928, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -1608255681432859501, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 5660722082931042183, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -1920408977801340858, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -4492903862963383580, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -2461651736281468160, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 6806332122629852016, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 1038157876379034624, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -2002489890957629348, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 5134608303649086925, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -8222636263476348176, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -4419951339115243466, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -4850274871672301892, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 4518309336545859139, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -3201875672063004497, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -8231789626743788764, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 8896833584497682125, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 8634793272165736004, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: -8411476906171061133, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 210929387393789014, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  - {fileID: 9100299970007112735, guid: 40bffed5f6a886a4993885dfdb338f31, type: 3}
+  angryTalkFrames:
+  - {fileID: 1783082589767188139, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -1743312484274530332, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 8724154140948883719, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -8459086706109423850, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -2132221359984293127, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 229329876348798542, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 3075552752080640026, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 4281676237647544602, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 4080996088340671002, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -3273491298945458366, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 4403155829727266551, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 5691784656639749408, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -1264507024421955534, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 3288055348849502129, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -2335294975155333672, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 7713740892330639818, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 3123675318498335891, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -8738782442800156918, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 8872397686382319593, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -4906336955223537389, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 7780521203157130210, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -9062542270427534498, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -3708699997869331309, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 5624168357170035650, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -1241790789796558547, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 4281538396365272045, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -5926021441450541549, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: 4155255726312529261, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -4126208924230950254, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  - {fileID: -1188487418591844621, guid: 7e37f0c127e0e48459bb2445292f0b14, type: 3}
+  idleFps: 30
+  talkFps: 30
+  helloLines:
+  - HELLO PRIVATE!
+  - IT'S ME
+  orderLines:
+  - PROVIDE ME A MASK
+  - I COME HERE FOR MASK
+  - LETS DO BUSINESS
+  waitingLines:
+  - GO ON
+  - NOW
+  - SLOW
+  - MY GRANDMA CAN DO IT FASTER THAN YOU DO
+  rate0Lines:
+  - THIS IS AWFUL, PRIVATE
+  - DISAPPOINTMENT
+  rate1Lines:
+  - YOU CAN DO BETTER, PRIVATE
+  - BAD MASK
+  rate2Lines:
+  - GOOD JOB, PRIVATE
+  - PRIVATE, I AM PROUD
+  goodbyeLines:
+  - GOODBYE
+  - I LEAVE NOW
